@@ -1,0 +1,3297 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook original-version="18.1" version="18.1" source-platform="win" source-build="2025.1">
+  <datasources>
+    <datasource caption="Care" inline="true" name="federated.care2025" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Care" name="textscan.care">
+            <connection class="textscan" directory="Data" filename="Care.csv" password="" server="" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.care" name="Care.csv" table="[Care#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            <column name="Month" datatype="string" ordinal="0" />
+            <column name="Panel" datatype="string" ordinal="1" />
+            <column name="Cohort" datatype="string" ordinal="2" />
+            <column name="MemberMonths" datatype="integer" ordinal="3" />
+            <column name="EducationDue" datatype="integer" ordinal="4" />
+            <column name="EducationDone" datatype="integer" ordinal="5" />
+            <column name="GapsDue" datatype="integer" ordinal="6" />
+            <column name="GapsClosed" datatype="integer" ordinal="7" />
+            <column name="Admissions" datatype="integer" ordinal="8" />
+            <column name="EDVisits" datatype="integer" ordinal="9" />
+            <column name="EligibleDischarges" datatype="integer" ordinal="10" />
+            <column name="Followups" datatype="integer" ordinal="11" />
+            <column name="Readmissions" datatype="integer" ordinal="12" />
+            <column name="MedicalPaid" datatype="integer" ordinal="13" />
+            <column name="InpatientPaid" datatype="integer" ordinal="14" />
+            <column name="FinalClaims" datatype="integer" ordinal="15" />
+            <column name="Denied" datatype="integer" ordinal="16" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>Month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Month]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>Month</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Panel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Panel]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>Panel</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Cohort</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Cohort]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>Cohort</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>MemberMonths</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[MemberMonths]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>MemberMonths</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>EducationDue</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EducationDue]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>EducationDue</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>EducationDone</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EducationDone]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>EducationDone</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>GapsDue</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[GapsDue]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>GapsDue</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>GapsClosed</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[GapsClosed]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>GapsClosed</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Admissions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Admissions]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>Admissions</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>EDVisits</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EDVisits]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>EDVisits</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>EligibleDischarges</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EligibleDischarges]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>EligibleDischarges</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Followups</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Followups]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>Followups</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Readmissions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Readmissions]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>Readmissions</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>MedicalPaid</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[MedicalPaid]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>MedicalPaid</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>InpatientPaid</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[InpatientPaid]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>InpatientPaid</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FinalClaims</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FinalClaims]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>FinalClaims</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Denied</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Denied]</local-name>
+            <parent-name>[Care.csv]</parent-name>
+            <remote-alias>Denied</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+      <column name="[MemberMonths]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[EducationDue]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[EducationDone]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[GapsDue]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[GapsClosed]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[Admissions]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[EDVisits]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[EligibleDischarges]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[Followups]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[Readmissions]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[MedicalPaid]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[InpatientPaid]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[Denied]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[Calculation_1000]" datatype="real" role="measure" type="quantitative" caption="Attributed member-months" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([MemberMonths])" />
+      </column>
+      <column name="[Calculation_1001]" datatype="real" role="measure" type="quantitative" caption="Education opportunities" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([EducationDue])" />
+      </column>
+      <column name="[Calculation_1002]" datatype="real" role="measure" type="quantitative" caption="Education due per 100 member-months" default-format="n#,##0.00">
+        <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (100*SUM([EducationDue])) / (SUM([MemberMonths])) END" />
+      </column>
+      <column name="[Calculation_1003]" datatype="real" role="measure" type="quantitative" caption="Education completions" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([EducationDone])" />
+      </column>
+      <column name="[Calculation_1004]" datatype="real" role="measure" type="quantitative" caption="Education completion rate" default-format="p0.0%">
+        <calculation class="tableau" formula="IF (SUM([EducationDue])) &lt;&gt; 0 THEN (SUM([EducationDone])) / (SUM([EducationDue])) END" />
+      </column>
+      <column name="[Calculation_1005]" datatype="real" role="measure" type="quantitative" caption="Outstanding education opportunities" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([EducationDue])-SUM([EducationDone])" />
+      </column>
+      <column name="[Calculation_1006]" datatype="real" role="measure" type="quantitative" caption="Quality gaps due" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([GapsDue])" />
+      </column>
+      <column name="[Calculation_1007]" datatype="real" role="measure" type="quantitative" caption="Gap closure rate" default-format="p0.0%">
+        <calculation class="tableau" formula="IF (SUM([GapsDue])) &lt;&gt; 0 THEN (SUM([GapsClosed])) / (SUM([GapsDue])) END" />
+      </column>
+      <column name="[Calculation_1008]" datatype="real" role="measure" type="quantitative" caption="Unresolved gaps" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([GapsDue])-SUM([GapsClosed])" />
+      </column>
+      <column name="[Calculation_1009]" datatype="real" role="measure" type="quantitative" caption="Inpatient admissions" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([Admissions])" />
+      </column>
+      <column name="[Calculation_1010]" datatype="real" role="measure" type="quantitative" caption="Admissions per 1000 member-months" default-format="n#,##0.00">
+        <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (1000*SUM([Admissions])) / (SUM([MemberMonths])) END" />
+      </column>
+      <column name="[Calculation_1011]" datatype="real" role="measure" type="quantitative" caption="ED visits per 1000 member-months" default-format="n#,##0.00">
+        <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (1000*SUM([EDVisits])) / (SUM([MemberMonths])) END" />
+      </column>
+      <column name="[Calculation_1012]" datatype="real" role="measure" type="quantitative" caption="Eligible discharges" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([EligibleDischarges])" />
+      </column>
+      <column name="[Calculation_1013]" datatype="real" role="measure" type="quantitative" caption="Seven-day follow-up rate" default-format="p0.0%">
+        <calculation class="tableau" formula="IF (SUM([EligibleDischarges])) &lt;&gt; 0 THEN (SUM([Followups])) / (SUM([EligibleDischarges])) END" />
+      </column>
+      <column name="[Calculation_1014]" datatype="real" role="measure" type="quantitative" caption="Discharges without timely follow-up" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([EligibleDischarges])-SUM([Followups])" />
+      </column>
+      <column name="[Calculation_1015]" datatype="real" role="measure" type="quantitative" caption="Index discharges with return" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([Readmissions])" />
+      </column>
+      <column name="[Calculation_1016]" datatype="real" role="measure" type="quantitative" caption="Observed 30-day return rate" default-format="p0.0%">
+        <calculation class="tableau" formula="IF (SUM([EligibleDischarges])) &lt;&gt; 0 THEN (SUM([Readmissions])) / (SUM([EligibleDischarges])) END" />
+      </column>
+      <column name="[Calculation_1017]" datatype="real" role="measure" type="quantitative" caption="Discharges without return" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([EligibleDischarges])-SUM([Readmissions])" />
+      </column>
+      <column name="[Calculation_1018]" datatype="real" role="measure" type="quantitative" caption="Medical plan payments" default-format="c$#,##0.00">
+        <calculation class="tableau" formula="SUM([MedicalPaid])" />
+      </column>
+      <column name="[Calculation_1019]" datatype="real" role="measure" type="quantitative" caption="Medical paid PMPM" default-format="c$#,##0.00">
+        <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (SUM([MedicalPaid])) / (SUM([MemberMonths])) END" />
+      </column>
+      <column name="[Calculation_1020]" datatype="real" role="measure" type="quantitative" caption="Other medical paid PMPM" default-format="c$#,##0.00">
+        <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN ((SUM([MedicalPaid])-SUM([InpatientPaid]))) / (SUM([MemberMonths])) END" />
+      </column>
+      <column name="[Calculation_1021]" datatype="real" role="measure" type="quantitative" caption="Inpatient plan payments" default-format="c$#,##0.00">
+        <calculation class="tableau" formula="SUM([InpatientPaid])" />
+      </column>
+      <column name="[Calculation_1022]" datatype="real" role="measure" type="quantitative" caption="Paid per inpatient admission" default-format="c$#,##0.00">
+        <calculation class="tableau" formula="IF (SUM([Admissions])) &lt;&gt; 0 THEN (SUM([InpatientPaid])) / (SUM([Admissions])) END" />
+      </column>
+      <column name="[Calculation_1023]" datatype="real" role="measure" type="quantitative" caption="Inpatient paid PMPM" default-format="c$#,##0.00">
+        <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (SUM([InpatientPaid])) / (SUM([MemberMonths])) END" />
+      </column>
+      <column name="[Calculation_1024]" datatype="real" role="measure" type="quantitative" caption="Finalized claims" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([FinalClaims])" />
+      </column>
+      <column name="[Calculation_1025]" datatype="real" role="measure" type="quantitative" caption="Fully denied claims" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([Denied])" />
+      </column>
+      <column name="[Calculation_1026]" datatype="real" role="measure" type="quantitative" caption="Final denial rate" default-format="p0.0%">
+        <calculation class="tableau" formula="IF (SUM([FinalClaims])) &lt;&gt; 0 THEN (SUM([Denied])) / (SUM([FinalClaims])) END" />
+      </column>
+      <column name="[Calculation_1030]" datatype="real" role="measure" type="quantitative" caption="Kidney failure member-months" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM(IF [Cohort] = &quot;Kidney failure&quot; THEN [MemberMonths] ELSE 0 END)" />
+      </column>
+      <column name="[Calculation_1031]" datatype="real" role="measure" type="quantitative" caption="Education incomplete rate" default-format="p0.0%">
+        <calculation class="tableau" formula="IF (SUM([EducationDue])) &lt;&gt; 0 THEN ((SUM([EducationDue])-SUM([EducationDone]))) / (SUM([EducationDue])) END" />
+      </column>
+      <column name="[Calculation_1032]" datatype="real" role="measure" type="quantitative" caption="Quality gaps completed" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([GapsClosed])" />
+      </column>
+      <column name="[Calculation_1033]" datatype="real" role="measure" type="quantitative" caption="Emergency visits" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([EDVisits])" />
+      </column>
+      <column name="[Calculation_1034]" datatype="real" role="measure" type="quantitative" caption="Timely follow-up completions" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([Followups])" />
+      </column>
+      <column name="[Calculation_1035]" datatype="real" role="measure" type="quantitative" caption="Observed no-return share" default-format="p0.0%">
+        <calculation class="tableau" formula="IF (SUM([EligibleDischarges])) &lt;&gt; 0 THEN ((SUM([EligibleDischarges])-SUM([Readmissions]))) / (SUM([EligibleDischarges])) END" />
+      </column>
+      <column name="[Calculation_1036]" datatype="real" role="measure" type="quantitative" caption="Inpatient share of medical paid" default-format="p0.0%">
+        <calculation class="tableau" formula="IF (SUM([MedicalPaid])) &lt;&gt; 0 THEN (SUM([InpatientPaid])) / (SUM([MedicalPaid])) END" />
+      </column>
+      <column name="[Calculation_1037]" datatype="real" role="measure" type="quantitative" caption="Non-inpatient plan payments" default-format="c$#,##0.00">
+        <calculation class="tableau" formula="SUM([MedicalPaid])-SUM([InpatientPaid])" />
+      </column>
+      <column name="[Calculation_1038]" datatype="real" role="measure" type="quantitative" caption="Claims with payable lines" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([FinalClaims])-SUM([Denied])" />
+      </column>
+    </datasource>
+    <datasource caption="Delivery" inline="true" name="federated.delivery2025" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Delivery" name="textscan.delivery">
+            <connection class="textscan" directory="Data" filename="Delivery.csv" password="" server="" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.delivery" name="Delivery.csv" table="[Delivery#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            <column name="Month" datatype="string" ordinal="0" />
+            <column name="Panel" datatype="string" ordinal="1" />
+            <column name="Requests" datatype="integer" ordinal="2" />
+            <column name="Delivered" datatype="integer" ordinal="3" />
+            <column name="OnTime" datatype="integer" ordinal="4" />
+            <column name="ReviewDays" datatype="integer" ordinal="5" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>Month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Month]</local-name>
+            <parent-name>[Delivery.csv]</parent-name>
+            <remote-alias>Month</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Panel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Panel]</local-name>
+            <parent-name>[Delivery.csv]</parent-name>
+            <remote-alias>Panel</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Requests</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Requests]</local-name>
+            <parent-name>[Delivery.csv]</parent-name>
+            <remote-alias>Requests</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Delivered</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Delivered]</local-name>
+            <parent-name>[Delivery.csv]</parent-name>
+            <remote-alias>Delivered</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>OnTime</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[OnTime]</local-name>
+            <parent-name>[Delivery.csv]</parent-name>
+            <remote-alias>OnTime</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>ReviewDays</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ReviewDays]</local-name>
+            <parent-name>[Delivery.csv]</parent-name>
+            <remote-alias>ReviewDays</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Requests]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[Delivered]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[OnTime]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[ReviewDays]" datatype="integer" role="measure" type="quantitative" />
+      <column name="[Calculation_1027]" datatype="real" role="measure" type="quantitative" caption="Incoming requests" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([Requests])" />
+      </column>
+      <column name="[Calculation_1028]" datatype="real" role="measure" type="quantitative" caption="On-time delivery rate" default-format="p0.0%">
+        <calculation class="tableau" formula="IF (SUM([Delivered])) &lt;&gt; 0 THEN (SUM([OnTime])) / (SUM([Delivered])) END" />
+      </column>
+      <column name="[Calculation_1029]" datatype="real" role="measure" type="quantitative" caption="Mean review days" default-format="n#,##0.00">
+        <calculation class="tableau" formula="IF (SUM([Delivered])) &lt;&gt; 0 THEN (SUM([ReviewDays])) / (SUM([Delivered])) END" />
+      </column>
+      <column name="[Calculation_1039]" datatype="real" role="measure" type="quantitative" caption="Completed deliverables" default-format="n#,##0">
+        <calculation class="tableau" formula="SUM([Delivered])" />
+      </column>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="Attributed member-months">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Attributed member-months</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1000]" datatype="real" role="measure" type="quantitative" caption="Attributed member-months" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([MemberMonths])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1000]" derivation="User" name="[usr:Calculation_1000:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1000:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1000:qk]</cols>
+      </table>
+      <simple-id uuid="{9EEC26A2-26E5-4779-9A76-A5818E026FAB}" />
+    </worksheet>
+    <worksheet name="Education opportunities">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Education opportunities</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1001]" datatype="real" role="measure" type="quantitative" caption="Education opportunities" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([EducationDue])" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1001]" derivation="User" name="[usr:Calculation_1001:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1001:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{722F7411-7F9C-43F2-B06D-71D8E8DD2A8B}" />
+    </worksheet>
+    <worksheet name="Education due per 100 member-months">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Education due per 100 member-months</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1002]" datatype="real" role="measure" type="quantitative" caption="Education due per 100 member-months" default-format="n#,##0.00">
+              <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (100*SUM([EducationDue])) / (SUM([MemberMonths])) END" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1002]" derivation="User" name="[usr:Calculation_1002:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1002:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1002:qk]</cols>
+      </table>
+      <simple-id uuid="{FC87D1A2-7362-465B-B9CF-F6F5E52AB0DD}" />
+    </worksheet>
+    <worksheet name="Kidney failure member-months">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Kidney failure member-months</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1030]" datatype="real" role="measure" type="quantitative" caption="Kidney failure member-months" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM(IF [Cohort] = &quot;Kidney failure&quot; THEN [MemberMonths] ELSE 0 END)" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1030]" derivation="User" name="[usr:Calculation_1030:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1030:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{00FE9B4F-3698-4518-82E4-E692EAF599BC}" />
+    </worksheet>
+    <worksheet name="Education completions">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Education completions</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1003]" datatype="real" role="measure" type="quantitative" caption="Education completions" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([EducationDone])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1003]" derivation="User" name="[usr:Calculation_1003:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1003:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1003:qk]</cols>
+      </table>
+      <simple-id uuid="{255392ED-D62A-499A-84EE-5C586E3F95C9}" />
+    </worksheet>
+    <worksheet name="Education completion rate">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Education completion rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1004]" datatype="real" role="measure" type="quantitative" caption="Education completion rate" default-format="p0.0%">
+              <calculation class="tableau" formula="IF (SUM([EducationDue])) &lt;&gt; 0 THEN (SUM([EducationDone])) / (SUM([EducationDue])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1004]" derivation="User" name="[usr:Calculation_1004:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1004:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{D189EB0B-F1B1-4855-A942-0A8BF838F88C}" />
+    </worksheet>
+    <worksheet name="Outstanding education opportunities">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Outstanding education opportunities</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1005]" datatype="real" role="measure" type="quantitative" caption="Outstanding education opportunities" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([EducationDue])-SUM([EducationDone])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1005]" derivation="User" name="[usr:Calculation_1005:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1005:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1005:qk]</cols>
+      </table>
+      <simple-id uuid="{D94B5987-AFBC-423B-B8B9-75C9802F15AA}" />
+    </worksheet>
+    <worksheet name="Education incomplete rate">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Education incomplete rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1031]" datatype="real" role="measure" type="quantitative" caption="Education incomplete rate" default-format="p0.0%">
+              <calculation class="tableau" formula="IF (SUM([EducationDue])) &lt;&gt; 0 THEN ((SUM([EducationDue])-SUM([EducationDone]))) / (SUM([EducationDue])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1031]" derivation="User" name="[usr:Calculation_1031:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1031:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{954B7482-35E6-4CC8-8A61-5899DE9544DE}" />
+    </worksheet>
+    <worksheet name="Quality gaps due">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Quality gaps due</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1006]" datatype="real" role="measure" type="quantitative" caption="Quality gaps due" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([GapsDue])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1006]" derivation="User" name="[usr:Calculation_1006:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1006:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1006:qk]</cols>
+      </table>
+      <simple-id uuid="{744CB1BD-F34C-44FE-ADF6-B4954DFF4702}" />
+    </worksheet>
+    <worksheet name="Gap closure rate">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Gap closure rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1007]" datatype="real" role="measure" type="quantitative" caption="Gap closure rate" default-format="p0.0%">
+              <calculation class="tableau" formula="IF (SUM([GapsDue])) &lt;&gt; 0 THEN (SUM([GapsClosed])) / (SUM([GapsDue])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1007]" derivation="User" name="[usr:Calculation_1007:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1007:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{0FF4BFB9-FF68-49C4-8311-1A88A454EA37}" />
+    </worksheet>
+    <worksheet name="Unresolved gaps">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Unresolved gaps</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1008]" datatype="real" role="measure" type="quantitative" caption="Unresolved gaps" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([GapsDue])-SUM([GapsClosed])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1008]" derivation="User" name="[usr:Calculation_1008:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1008:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1008:qk]</cols>
+      </table>
+      <simple-id uuid="{B1BCF1A5-C8C0-46A2-8CD2-60E9A4674D3C}" />
+    </worksheet>
+    <worksheet name="Quality gaps completed">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Quality gaps completed</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1032]" datatype="real" role="measure" type="quantitative" caption="Quality gaps completed" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([GapsClosed])" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1032]" derivation="User" name="[usr:Calculation_1032:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1032:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{045C1A6D-FE67-4CF3-B144-57ABD3EB31C9}" />
+    </worksheet>
+    <worksheet name="Inpatient admissions">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Inpatient admissions</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1009]" datatype="real" role="measure" type="quantitative" caption="Inpatient admissions" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([Admissions])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1009]" derivation="User" name="[usr:Calculation_1009:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1009:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1009:qk]</cols>
+      </table>
+      <simple-id uuid="{EF4D3652-0B7F-4498-8049-E17F60E24579}" />
+    </worksheet>
+    <worksheet name="Admissions per 1000 member-months">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Admissions per 1000 member-months</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1010]" datatype="real" role="measure" type="quantitative" caption="Admissions per 1000 member-months" default-format="n#,##0.00">
+              <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (1000*SUM([Admissions])) / (SUM([MemberMonths])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1010]" derivation="User" name="[usr:Calculation_1010:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1010:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{AE1F1FAF-33F7-4C17-BC01-3983F457E415}" />
+    </worksheet>
+    <worksheet name="ED visits per 1000 member-months">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">ED visits per 1000 member-months</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1011]" datatype="real" role="measure" type="quantitative" caption="ED visits per 1000 member-months" default-format="n#,##0.00">
+              <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (1000*SUM([EDVisits])) / (SUM([MemberMonths])) END" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1011]" derivation="User" name="[usr:Calculation_1011:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1011:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1011:qk]</cols>
+      </table>
+      <simple-id uuid="{11ECEB26-22A6-4A87-8BBB-9C509BA9F987}" />
+    </worksheet>
+    <worksheet name="Emergency visits">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Emergency visits</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1033]" datatype="real" role="measure" type="quantitative" caption="Emergency visits" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([EDVisits])" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1033]" derivation="User" name="[usr:Calculation_1033:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1033:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{2C1934DF-ABFE-4FB0-BE28-2D002180D3F0}" />
+    </worksheet>
+    <worksheet name="Eligible discharges">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Eligible discharges</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1012]" datatype="real" role="measure" type="quantitative" caption="Eligible discharges" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([EligibleDischarges])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1012]" derivation="User" name="[usr:Calculation_1012:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1012:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1012:qk]</cols>
+      </table>
+      <simple-id uuid="{4BD38E81-7AC8-4E4B-BF31-45B3626D2E9C}" />
+    </worksheet>
+    <worksheet name="Seven-day follow-up rate">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Seven-day follow-up rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1013]" datatype="real" role="measure" type="quantitative" caption="Seven-day follow-up rate" default-format="p0.0%">
+              <calculation class="tableau" formula="IF (SUM([EligibleDischarges])) &lt;&gt; 0 THEN (SUM([Followups])) / (SUM([EligibleDischarges])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1013]" derivation="User" name="[usr:Calculation_1013:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1013:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{880539F7-6E46-4F66-AEFE-5347FC7798B4}" />
+    </worksheet>
+    <worksheet name="Discharges without timely follow-up">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Discharges without timely follow-up</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1014]" datatype="real" role="measure" type="quantitative" caption="Discharges without timely follow-up" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([EligibleDischarges])-SUM([Followups])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1014]" derivation="User" name="[usr:Calculation_1014:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1014:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1014:qk]</cols>
+      </table>
+      <simple-id uuid="{46AC228F-6941-4D1C-B1A7-0169385A0AB4}" />
+    </worksheet>
+    <worksheet name="Timely follow-up completions">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Timely follow-up completions</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1034]" datatype="real" role="measure" type="quantitative" caption="Timely follow-up completions" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([Followups])" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1034]" derivation="User" name="[usr:Calculation_1034:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1034:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{6D71E440-68B5-4F20-8D21-53CB8D3A05D9}" />
+    </worksheet>
+    <worksheet name="Index discharges with return">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Index discharges with return</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1015]" datatype="real" role="measure" type="quantitative" caption="Index discharges with return" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([Readmissions])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1015]" derivation="User" name="[usr:Calculation_1015:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1015:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1015:qk]</cols>
+      </table>
+      <simple-id uuid="{1A3B9941-F7E7-49DE-9ACC-CFF99AC4867F}" />
+    </worksheet>
+    <worksheet name="Observed 30-day return rate">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Observed 30-day return rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1016]" datatype="real" role="measure" type="quantitative" caption="Observed 30-day return rate" default-format="p0.0%">
+              <calculation class="tableau" formula="IF (SUM([EligibleDischarges])) &lt;&gt; 0 THEN (SUM([Readmissions])) / (SUM([EligibleDischarges])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1016]" derivation="User" name="[usr:Calculation_1016:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1016:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{6CBDE65E-F021-4C75-BE07-AB7BB07BE450}" />
+    </worksheet>
+    <worksheet name="Discharges without return">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Discharges without return</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1017]" datatype="real" role="measure" type="quantitative" caption="Discharges without return" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([EligibleDischarges])-SUM([Readmissions])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1017]" derivation="User" name="[usr:Calculation_1017:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1017:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1017:qk]</cols>
+      </table>
+      <simple-id uuid="{A7E9D1E1-3FEA-4134-9247-365DBDEEE53E}" />
+    </worksheet>
+    <worksheet name="Observed no-return share">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Observed no-return share</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1035]" datatype="real" role="measure" type="quantitative" caption="Observed no-return share" default-format="p0.0%">
+              <calculation class="tableau" formula="IF (SUM([EligibleDischarges])) &lt;&gt; 0 THEN ((SUM([EligibleDischarges])-SUM([Readmissions]))) / (SUM([EligibleDischarges])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1035]" derivation="User" name="[usr:Calculation_1035:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1035:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{9AB04239-C75A-4491-A98A-E3DEF3190DA3}" />
+    </worksheet>
+    <worksheet name="Medical plan payments">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Medical plan payments</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1018]" datatype="real" role="measure" type="quantitative" caption="Medical plan payments" default-format="c$#,##0.00">
+              <calculation class="tableau" formula="SUM([MedicalPaid])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1018]" derivation="User" name="[usr:Calculation_1018:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1018:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1018:qk]</cols>
+      </table>
+      <simple-id uuid="{6FC202BC-6A11-4A4F-B86A-E0F88986732D}" />
+    </worksheet>
+    <worksheet name="Medical paid PMPM">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Medical paid PMPM</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1019]" datatype="real" role="measure" type="quantitative" caption="Medical paid PMPM" default-format="c$#,##0.00">
+              <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (SUM([MedicalPaid])) / (SUM([MemberMonths])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1019]" derivation="User" name="[usr:Calculation_1019:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1019:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{8342B28A-D5AC-4232-AB38-D682CBC74E21}" />
+    </worksheet>
+    <worksheet name="Other medical paid PMPM">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Other medical paid PMPM</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1020]" datatype="real" role="measure" type="quantitative" caption="Other medical paid PMPM" default-format="c$#,##0.00">
+              <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN ((SUM([MedicalPaid])-SUM([InpatientPaid]))) / (SUM([MemberMonths])) END" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1020]" derivation="User" name="[usr:Calculation_1020:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1020:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1020:qk]</cols>
+      </table>
+      <simple-id uuid="{011E55C3-2347-4501-952E-2D585E53C79D}" />
+    </worksheet>
+    <worksheet name="Inpatient share of medical paid">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Inpatient share of medical paid</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1036]" datatype="real" role="measure" type="quantitative" caption="Inpatient share of medical paid" default-format="p0.0%">
+              <calculation class="tableau" formula="IF (SUM([MedicalPaid])) &lt;&gt; 0 THEN (SUM([InpatientPaid])) / (SUM([MedicalPaid])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1036]" derivation="User" name="[usr:Calculation_1036:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1036:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{165F4540-5D55-46E2-8DB2-EB59063EEE04}" />
+    </worksheet>
+    <worksheet name="Inpatient plan payments">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Inpatient plan payments</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1021]" datatype="real" role="measure" type="quantitative" caption="Inpatient plan payments" default-format="c$#,##0.00">
+              <calculation class="tableau" formula="SUM([InpatientPaid])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1021]" derivation="User" name="[usr:Calculation_1021:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1021:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1021:qk]</cols>
+      </table>
+      <simple-id uuid="{C43C3A17-9645-4AE3-887F-C43830CFA2EC}" />
+    </worksheet>
+    <worksheet name="Paid per inpatient admission">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Paid per inpatient admission</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1022]" datatype="real" role="measure" type="quantitative" caption="Paid per inpatient admission" default-format="c$#,##0.00">
+              <calculation class="tableau" formula="IF (SUM([Admissions])) &lt;&gt; 0 THEN (SUM([InpatientPaid])) / (SUM([Admissions])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1022]" derivation="User" name="[usr:Calculation_1022:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1022:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{AD8475AD-CE98-4127-BE86-A06416D49EE9}" />
+    </worksheet>
+    <worksheet name="Inpatient paid PMPM">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Inpatient paid PMPM</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1023]" datatype="real" role="measure" type="quantitative" caption="Inpatient paid PMPM" default-format="c$#,##0.00">
+              <calculation class="tableau" formula="IF (SUM([MemberMonths])) &lt;&gt; 0 THEN (SUM([InpatientPaid])) / (SUM([MemberMonths])) END" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1023]" derivation="User" name="[usr:Calculation_1023:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1023:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1023:qk]</cols>
+      </table>
+      <simple-id uuid="{60E826E1-159B-459E-A784-827C67811085}" />
+    </worksheet>
+    <worksheet name="Non-inpatient plan payments">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Non-inpatient plan payments</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1037]" datatype="real" role="measure" type="quantitative" caption="Non-inpatient plan payments" default-format="c$#,##0.00">
+              <calculation class="tableau" formula="SUM([MedicalPaid])-SUM([InpatientPaid])" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1037]" derivation="User" name="[usr:Calculation_1037:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1037:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{C0B1AF29-4DAD-43D8-94C2-4A19CA96EEF8}" />
+    </worksheet>
+    <worksheet name="Finalized claims">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Finalized claims</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1024]" datatype="real" role="measure" type="quantitative" caption="Finalized claims" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([FinalClaims])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1024]" derivation="User" name="[usr:Calculation_1024:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1024:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1024:qk]</cols>
+      </table>
+      <simple-id uuid="{A1BB42D6-7BE6-4667-8A87-9392128F875E}" />
+    </worksheet>
+    <worksheet name="Fully denied claims">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Fully denied claims</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1025]" datatype="real" role="measure" type="quantitative" caption="Fully denied claims" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([Denied])" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1025]" derivation="User" name="[usr:Calculation_1025:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1025:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{581BF642-D795-4032-8969-7E8DD43AB29A}" />
+    </worksheet>
+    <worksheet name="Final denial rate">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Final denial rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1026]" datatype="real" role="measure" type="quantitative" caption="Final denial rate" default-format="p0.0%">
+              <calculation class="tableau" formula="IF (SUM([FinalClaims])) &lt;&gt; 0 THEN (SUM([Denied])) / (SUM([FinalClaims])) END" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1026]" derivation="User" name="[usr:Calculation_1026:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+              <text column="[federated.care2025].[usr:Calculation_1026:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[none:Panel:nk] / [federated.care2025].[none:Cohort:nk]</rows>
+        <cols>[federated.care2025].[usr:Calculation_1026:qk]</cols>
+      </table>
+      <simple-id uuid="{BF5C5611-E3FC-46F8-885B-BFE9D678F0E2}" />
+    </worksheet>
+    <worksheet name="Claims with payable lines">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Claims with payable lines</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Care" name="federated.care2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.care2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Cohort]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1038]" datatype="real" role="measure" type="quantitative" caption="Claims with payable lines" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([FinalClaims])-SUM([Denied])" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Cohort]" derivation="None" name="[none:Cohort:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1038]" derivation="User" name="[usr:Calculation_1038:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.care2025].[none:Cohort:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.care2025].[usr:Calculation_1038:qk]</rows>
+        <cols>[federated.care2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{5A3FDADC-28EB-4DED-8B5E-856730BA4E7B}" />
+    </worksheet>
+    <worksheet name="Incoming requests">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Incoming requests</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Delivery" name="federated.delivery2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.delivery2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1027]" datatype="real" role="measure" type="quantitative" caption="Incoming requests" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([Requests])" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1027]" derivation="User" name="[usr:Calculation_1027:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.delivery2025].[usr:Calculation_1027:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.delivery2025].[none:Panel:nk]</rows>
+        <cols>[federated.delivery2025].[usr:Calculation_1027:qk]</cols>
+      </table>
+      <simple-id uuid="{6E254C65-DB5D-45A7-9010-0C3BB26F1D16}" />
+    </worksheet>
+    <worksheet name="On-time delivery rate">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">On-time delivery rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Delivery" name="federated.delivery2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.delivery2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1028]" datatype="real" role="measure" type="quantitative" caption="On-time delivery rate" default-format="p0.0%">
+              <calculation class="tableau" formula="IF (SUM([Delivered])) &lt;&gt; 0 THEN (SUM([OnTime])) / (SUM([Delivered])) END" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1028]" derivation="User" name="[usr:Calculation_1028:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.delivery2025].[none:Panel:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.delivery2025].[usr:Calculation_1028:qk]</rows>
+        <cols>[federated.delivery2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{7E111E1B-AED6-45C3-A001-4D67B715A061}" />
+    </worksheet>
+    <worksheet name="Mean review days">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Mean review days</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Delivery" name="federated.delivery2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.delivery2025">
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1029]" datatype="real" role="measure" type="quantitative" caption="Mean review days" default-format="n#,##0.00">
+              <calculation class="tableau" formula="IF (SUM([Delivered])) &lt;&gt; 0 THEN (SUM([ReviewDays])) / (SUM([Delivered])) END" />
+            </column>
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1029]" derivation="User" name="[usr:Calculation_1029:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.delivery2025].[usr:Calculation_1029:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.delivery2025].[none:Panel:nk]</rows>
+        <cols>[federated.delivery2025].[usr:Calculation_1029:qk]</cols>
+      </table>
+      <simple-id uuid="{65E33DF8-823A-48CD-9B7D-44BA9790D733}" />
+    </worksheet>
+    <worksheet name="Completed deliverables">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname="Tableau Medium" fontsize="14" fontcolor="#173D49">Completed deliverables</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Delivery" name="federated.delivery2025" />
+          </datasources>
+          <datasource-dependencies datasource="federated.delivery2025">
+            <column name="[Month]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Panel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Calculation_1039]" datatype="real" role="measure" type="quantitative" caption="Completed deliverables" default-format="n#,##0">
+              <calculation class="tableau" formula="SUM([Delivered])" />
+            </column>
+            <column-instance column="[Month]" derivation="None" name="[none:Month:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Panel]" derivation="None" name="[none:Panel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1039]" derivation="User" name="[usr:Calculation_1039:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.delivery2025].[none:Panel:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.delivery2025].[usr:Calculation_1039:qk]</rows>
+        <cols>[federated.delivery2025].[none:Month:nk]</cols>
+      </table>
+      <simple-id uuid="{61AD2C6B-6E5F-4DF2-9C24-B842DCA0B691}" />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="Introduction" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Introduction</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Kidney care performance | Integrated population health and partner reporting</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" type-v2="text" x="1200" y="22500" w="97600" h="22000" is-floating="true">
+            <formatted-text>
+              <run fontsize="18" fontname="Tableau Medium" fontcolor="#173D49">BUSINESS PURPOSE
+Connect kidney population reporting with care quality, claims, utilization and financial outcomes. Review partner-panel variation and identify drivers with clinical and operational teams.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" type-v2="text" x="1200" y="46500" w="97600" h="24000" is-floating="true">
+            <formatted-text>
+              <run fontsize="17" fontname="Tableau Medium" fontcolor="#173D49">HOW TO USE THIS WORKBOOK
+Start with attributed exposure, compare like cohorts, examine discharge outcomes and spending, then review analytics delivery commitments. Each tab contains four measures and a cohort or time breakdown.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" type-v2="text" x="1200" y="72500" w="97600" h="25500" is-floating="true">
+            <formatted-text>
+              <run fontsize="15" fontname="Tableau Medium" fontcolor="#173D49">DATA AND INTERPRETATION
+Illustrative 2025 data for three fictional partner panels and two kidney cohorts. Observed rates are unadjusted and use synthetic eligibility rules. Review denominator and claims maturity before interpreting differences.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{F5EE13D7-39FB-4B4D-BD6B-BC997A29E7A3}" />
+    </dashboard>
+    <dashboard name="Attributed population" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Attributed population</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Member-months count one covered month per attributed person. Education opportunities use the due month.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Attributed member-months" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Education opportunities" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Education due per 100 member-months" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Kidney failure member-months" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{818DC78A-DF51-4EEA-BFBA-56EDB0AF788D}" />
+    </dashboard>
+    <dashboard name="Education outreach" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Education outreach</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Count documented education completion among opportunities due in that month.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Education completions" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Education completion rate" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Outstanding education opportunities" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Education incomplete rate" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{6F30E002-7C3F-44B8-841D-8236D72ED377}" />
+    </dashboard>
+    <dashboard name="Quality gap closure" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Quality gap closure</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Count care-plan tasks by due month. Closed tasks were completed by month end.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Quality gaps due" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Gap closure rate" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Unresolved gaps" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Quality gaps completed" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{B2F09082-FA74-4ECF-9EC5-1758C4F08D29}" />
+    </dashboard>
+    <dashboard name="Acute utilization" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Acute utilization</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Count admission and emergency visit events by event month. Both may occur during the same episode.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Inpatient admissions" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Admissions per 1000 member-months" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="ED visits per 1000 member-months" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Emergency visits" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{9C86C615-C8E5-4183-8355-90DEAA9F52BF}" />
+    </dashboard>
+    <dashboard name="Discharge follow-up" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Discharge follow-up</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Group index discharges with complete 30-day observation by discharge month. Count documented follow-up within seven days.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Eligible discharges" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Seven-day follow-up rate" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Discharges without timely follow-up" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Timely follow-up completions" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{34C78FFF-CB46-4DCC-ADD9-BDC1B316F88B}" />
+    </dashboard>
+    <dashboard name="Readmission review" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Readmission review</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Count at most one 30-day inpatient return for each eligible index discharge. Rates are unadjusted.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Index discharges with return" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Observed 30-day return rate" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Discharges without return" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Observed no-return share" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{727E32F4-09BA-4CDF-8401-F82D1EB5DD36}" />
+    </dashboard>
+    <dashboard name="Medical spending" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Medical spending</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Final medical claim payments in USD by service month after runout. PMPM means per covered member-month.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Medical plan payments" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Medical paid PMPM" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Other medical paid PMPM" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Inpatient share of medical paid" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{B3C0EF73-E303-4229-AD52-EA35947CB788}" />
+    </dashboard>
+    <dashboard name="Inpatient cost drivers" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Inpatient cost drivers</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Align inpatient dollars and admissions to the admission month. Decompose PMPM into frequency times cost per admission.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Inpatient plan payments" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Paid per inpatient admission" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Inpatient paid PMPM" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Non-inpatient plan payments" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{C2B8F375-3563-445F-AAC9-5F008EAF8137}" />
+    </dashboard>
+    <dashboard name="Claims performance" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Claims performance</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Count final claim headers by service month after runout. Fully denied means all lines were denied.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Finalized claims" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Fully denied claims" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Final denial rate" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Claims with payable lines" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{E96C862C-D914-42DC-9BE7-6F2194369C3A}" />
+    </dashboard>
+    <dashboard name="Analytics delivery" enable-sort-zone-taborder="true">
+      <style />
+      <size maxheight="850" maxwidth="1440" minheight="850" minwidth="1440" sizing-mode="fixed" />
+      <zones>
+        <zone id="1" type-v2="layout-basic" x="0" y="0" w="100000" h="100000">
+          <zone-style>
+            <format attr="background-color" value="#EAF1F2" />
+            <format attr="border-style" value="none" />
+            <format attr="margin" value="0" />
+          </zone-style>
+          <zone id="2" type-v2="text" x="0" y="0" w="100000" h="9500" is-floating="true">
+            <formatted-text>
+              <run fontsize="24" fontname="Tableau Medium" fontcolor="#FFFFFF">Analytics delivery</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#173D49" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="3" type-v2="text" x="1200" y="10500" w="97600" h="10500" is-floating="true">
+            <formatted-text>
+              <run fontsize="13" fontname="Tableau Medium" fontcolor="#173D49">Count requests by intake month and deliveries by completion month. On time means delivered by the agreed due date.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Incoming requests" x="1200" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="On-time delivery rate" x="50300" y="22500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="6" name="Mean review days" x="1200" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone id="7" name="Completed deliverables" x="50300" y="60500" w="48300" h="37000" is-floating="true">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{61DDFBCE-F616-4FA4-8F99-90C1325250F4}" />
+    </dashboard>
+  </dashboards>
+  <windows source-height="30">
+    <window class="dashboard" name="Introduction" maximized="true">
+      <viewpoints />
+      <simple-id uuid="{A920F980-53EE-453F-951F-B140F3196FB9}" />
+    </window>
+    <window class="dashboard" name="Attributed population" maximized="true">
+      <viewpoints>
+        <viewpoint name="Attributed member-months">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Education opportunities">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Education due per 100 member-months">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Kidney failure member-months">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{0F64F208-2F01-4E90-B49E-DC29D8C2B538}" />
+    </window>
+    <window class="dashboard" name="Education outreach" maximized="true">
+      <viewpoints>
+        <viewpoint name="Education completions">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Education completion rate">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Outstanding education opportunities">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Education incomplete rate">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{BCAAB8C1-7A28-4518-B6C9-2CEB806E6EEC}" />
+    </window>
+    <window class="dashboard" name="Quality gap closure" maximized="true">
+      <viewpoints>
+        <viewpoint name="Quality gaps due">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Gap closure rate">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Unresolved gaps">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Quality gaps completed">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{C774EC2B-8CE0-48E5-AF52-6566D6406817}" />
+    </window>
+    <window class="dashboard" name="Acute utilization" maximized="true">
+      <viewpoints>
+        <viewpoint name="Inpatient admissions">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Admissions per 1000 member-months">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="ED visits per 1000 member-months">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Emergency visits">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{9AA6C52F-9374-4BF8-9B57-DDB76E9DA471}" />
+    </window>
+    <window class="dashboard" name="Discharge follow-up" maximized="true">
+      <viewpoints>
+        <viewpoint name="Eligible discharges">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Seven-day follow-up rate">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Discharges without timely follow-up">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Timely follow-up completions">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{DF2113E6-D8E3-4016-AE6B-FC69E7F86EEA}" />
+    </window>
+    <window class="dashboard" name="Readmission review" maximized="true">
+      <viewpoints>
+        <viewpoint name="Index discharges with return">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Observed 30-day return rate">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Discharges without return">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Observed no-return share">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{9FD91803-7F17-49E7-AAC1-9F1CB77FDD88}" />
+    </window>
+    <window class="dashboard" name="Medical spending" maximized="true">
+      <viewpoints>
+        <viewpoint name="Medical plan payments">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Medical paid PMPM">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Other medical paid PMPM">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Inpatient share of medical paid">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{63D04A04-DBC4-4113-82EF-3D2C0D73111A}" />
+    </window>
+    <window class="dashboard" name="Inpatient cost drivers" maximized="true">
+      <viewpoints>
+        <viewpoint name="Inpatient plan payments">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Paid per inpatient admission">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Inpatient paid PMPM">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Non-inpatient plan payments">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{5791304E-28DC-4D2F-B93D-1FAFB87A7D4A}" />
+    </window>
+    <window class="dashboard" name="Claims performance" maximized="true">
+      <viewpoints>
+        <viewpoint name="Finalized claims">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Fully denied claims">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Final denial rate">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Claims with payable lines">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{709FD6F2-B5E6-4E6D-94B4-4D60C9D3F07C}" />
+    </window>
+    <window class="dashboard" name="Analytics delivery" maximized="true">
+      <viewpoints>
+        <viewpoint name="Incoming requests">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="On-time delivery rate">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Mean review days">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Completed deliverables">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <simple-id uuid="{F5141696-9245-4DD9-8F85-023820633E78}" />
+    </window>
+    <window class="worksheet" name="Attributed member-months" hidden="true">
+      <simple-id uuid="{E2AC03EB-4651-4E2F-8E1C-A6FB2AC51E12}" />
+    </window>
+    <window class="worksheet" name="Education opportunities" hidden="true">
+      <simple-id uuid="{FA4283FA-93BA-456B-8D3D-BFD78B2B41D7}" />
+    </window>
+    <window class="worksheet" name="Education due per 100 member-months" hidden="true">
+      <simple-id uuid="{88B84629-C2DF-4A3F-AE57-8AC7EE3E3590}" />
+    </window>
+    <window class="worksheet" name="Kidney failure member-months" hidden="true">
+      <simple-id uuid="{8B5452C2-0D2B-4E2E-80EE-EB4D8D321AA2}" />
+    </window>
+    <window class="worksheet" name="Education completions" hidden="true">
+      <simple-id uuid="{EF103318-6C15-4A76-AE21-078E8D96B60E}" />
+    </window>
+    <window class="worksheet" name="Education completion rate" hidden="true">
+      <simple-id uuid="{53AB8820-B1B9-4681-A4AB-08DA7D3F189C}" />
+    </window>
+    <window class="worksheet" name="Outstanding education opportunities" hidden="true">
+      <simple-id uuid="{0A03DFA3-CD77-45C5-A3D8-A511269342AC}" />
+    </window>
+    <window class="worksheet" name="Education incomplete rate" hidden="true">
+      <simple-id uuid="{3CD1F5E3-001C-43B8-8808-BFF307C10995}" />
+    </window>
+    <window class="worksheet" name="Quality gaps due" hidden="true">
+      <simple-id uuid="{58BF6E4F-0AB4-41B5-B2E7-E255CBF162C2}" />
+    </window>
+    <window class="worksheet" name="Gap closure rate" hidden="true">
+      <simple-id uuid="{9823B2D3-8C97-44B0-B46F-19F7CFF0F146}" />
+    </window>
+    <window class="worksheet" name="Unresolved gaps" hidden="true">
+      <simple-id uuid="{D639F1E9-F6DA-40D5-90A2-C9378C0753B5}" />
+    </window>
+    <window class="worksheet" name="Quality gaps completed" hidden="true">
+      <simple-id uuid="{AE181FD5-01E0-4D66-BD68-6F79C5FE925D}" />
+    </window>
+    <window class="worksheet" name="Inpatient admissions" hidden="true">
+      <simple-id uuid="{E24F4E72-E672-4FEA-8971-AA2B7581F6DE}" />
+    </window>
+    <window class="worksheet" name="Admissions per 1000 member-months" hidden="true">
+      <simple-id uuid="{D320B417-3482-4397-9993-45E56AC0B0E5}" />
+    </window>
+    <window class="worksheet" name="ED visits per 1000 member-months" hidden="true">
+      <simple-id uuid="{6C1AD070-BA91-465B-9E81-A584712E1653}" />
+    </window>
+    <window class="worksheet" name="Emergency visits" hidden="true">
+      <simple-id uuid="{46190D56-1CD1-43F5-96AA-894A4B7C8E67}" />
+    </window>
+    <window class="worksheet" name="Eligible discharges" hidden="true">
+      <simple-id uuid="{8CEAF3FA-F082-4059-8C2B-54D4E6082EA3}" />
+    </window>
+    <window class="worksheet" name="Seven-day follow-up rate" hidden="true">
+      <simple-id uuid="{387DDABF-F7D4-4DD8-AE05-223B7CDA7DFA}" />
+    </window>
+    <window class="worksheet" name="Discharges without timely follow-up" hidden="true">
+      <simple-id uuid="{8686FA74-68FF-4090-B946-2EDF82987599}" />
+    </window>
+    <window class="worksheet" name="Timely follow-up completions" hidden="true">
+      <simple-id uuid="{D745FF09-B32B-46C0-B9FA-91C99318D9A0}" />
+    </window>
+    <window class="worksheet" name="Index discharges with return" hidden="true">
+      <simple-id uuid="{F59F6443-8E06-4618-89F7-B981B325694A}" />
+    </window>
+    <window class="worksheet" name="Observed 30-day return rate" hidden="true">
+      <simple-id uuid="{1E50C40A-84D3-4211-9E54-4C4C6004B687}" />
+    </window>
+    <window class="worksheet" name="Discharges without return" hidden="true">
+      <simple-id uuid="{D3CD4140-B709-487B-9AD6-18DFF720FA32}" />
+    </window>
+    <window class="worksheet" name="Observed no-return share" hidden="true">
+      <simple-id uuid="{9B16508B-EB60-4750-87A9-8757E3A3D62B}" />
+    </window>
+    <window class="worksheet" name="Medical plan payments" hidden="true">
+      <simple-id uuid="{B428597D-FA5E-498E-AA0B-EAAE21B6DE4C}" />
+    </window>
+    <window class="worksheet" name="Medical paid PMPM" hidden="true">
+      <simple-id uuid="{505B80D4-CAB7-47D8-9E1E-828B212A8136}" />
+    </window>
+    <window class="worksheet" name="Other medical paid PMPM" hidden="true">
+      <simple-id uuid="{357DEE40-9CF8-4624-B3D7-33C01E4FF350}" />
+    </window>
+    <window class="worksheet" name="Inpatient share of medical paid" hidden="true">
+      <simple-id uuid="{52770991-BE39-4B12-8DD8-07CE171332D6}" />
+    </window>
+    <window class="worksheet" name="Inpatient plan payments" hidden="true">
+      <simple-id uuid="{CBB704C5-279B-4133-A296-F4843B80E056}" />
+    </window>
+    <window class="worksheet" name="Paid per inpatient admission" hidden="true">
+      <simple-id uuid="{22636414-EB7E-478E-AA85-FB8A7814C5BF}" />
+    </window>
+    <window class="worksheet" name="Inpatient paid PMPM" hidden="true">
+      <simple-id uuid="{07632411-DFB6-40A2-B438-2A7B67F5161B}" />
+    </window>
+    <window class="worksheet" name="Non-inpatient plan payments" hidden="true">
+      <simple-id uuid="{9CB3CACC-4B81-4E3B-88FB-32BC43B674B3}" />
+    </window>
+    <window class="worksheet" name="Finalized claims" hidden="true">
+      <simple-id uuid="{6F24AD99-ED78-48D2-945A-01523152D47E}" />
+    </window>
+    <window class="worksheet" name="Fully denied claims" hidden="true">
+      <simple-id uuid="{E2FE4E48-E099-4D03-97A2-45F317EEDDBD}" />
+    </window>
+    <window class="worksheet" name="Final denial rate" hidden="true">
+      <simple-id uuid="{D164CFC4-3CA8-4033-99C1-D6237C2F0B60}" />
+    </window>
+    <window class="worksheet" name="Claims with payable lines" hidden="true">
+      <simple-id uuid="{EC14F3D6-BBAF-4701-BC9A-8C49DB2CE24B}" />
+    </window>
+    <window class="worksheet" name="Incoming requests" hidden="true">
+      <simple-id uuid="{1BC2F0BC-482F-4555-9B83-15380EDE4CF7}" />
+    </window>
+    <window class="worksheet" name="On-time delivery rate" hidden="true">
+      <simple-id uuid="{AAEC84B3-CA9F-4765-AFB7-E7E26D7135C1}" />
+    </window>
+    <window class="worksheet" name="Mean review days" hidden="true">
+      <simple-id uuid="{07C87E0C-2262-4122-8F19-1DD624CD0969}" />
+    </window>
+    <window class="worksheet" name="Completed deliverables" hidden="true">
+      <simple-id uuid="{62958375-9F73-45F0-A3C9-CC3E8D25206B}" />
+    </window>
+  </windows>
+</workbook>

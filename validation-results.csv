@@ -1,0 +1,929 @@
+Measure,Grain,Slice,SQL result
+Attributed member-months,Portfolio,All,30348
+Attributed member-months,Panel,Panel A,8796
+Attributed member-months,Panel,Panel B,10116
+Attributed member-months,Panel,Panel C,11436
+Attributed member-months,Month,2025-01,2166
+Attributed member-months,Month,2025-02,2232
+Attributed member-months,Month,2025-03,2298
+Attributed member-months,Month,2025-04,2364
+Attributed member-months,Month,2025-05,2430
+Attributed member-months,Month,2025-06,2496
+Attributed member-months,Month,2025-07,2562
+Attributed member-months,Month,2025-08,2628
+Attributed member-months,Month,2025-09,2694
+Attributed member-months,Month,2025-10,2760
+Attributed member-months,Month,2025-11,2826
+Attributed member-months,Month,2025-12,2892
+Attributed member-months,Cohort,Advanced CKD,17514
+Attributed member-months,Cohort,Kidney failure,12834
+Attributed member-months,Panel|Cohort,Panel A|Advanced CKD,5178
+Attributed member-months,Panel|Cohort,Panel A|Kidney failure,3618
+Attributed member-months,Panel|Cohort,Panel B|Advanced CKD,5838
+Attributed member-months,Panel|Cohort,Panel B|Kidney failure,4278
+Attributed member-months,Panel|Cohort,Panel C|Advanced CKD,6498
+Attributed member-months,Panel|Cohort,Panel C|Kidney failure,4938
+Education opportunities,Portfolio,All,5034
+Education opportunities,Panel,Panel A,1679
+Education opportunities,Panel,Panel B,1635
+Education opportunities,Panel,Panel C,1720
+Education opportunities,Month,2025-01,428
+Education opportunities,Month,2025-02,458
+Education opportunities,Month,2025-03,430
+Education opportunities,Month,2025-04,385
+Education opportunities,Month,2025-05,469
+Education opportunities,Month,2025-06,443
+Education opportunities,Month,2025-07,450
+Education opportunities,Month,2025-08,382
+Education opportunities,Month,2025-09,400
+Education opportunities,Month,2025-10,347
+Education opportunities,Month,2025-11,450
+Education opportunities,Month,2025-12,392
+Education opportunities,Cohort,Advanced CKD,2502
+Education opportunities,Cohort,Kidney failure,2532
+Education opportunities,Panel|Cohort,Panel A|Advanced CKD,834
+Education opportunities,Panel|Cohort,Panel A|Kidney failure,845
+Education opportunities,Panel|Cohort,Panel B|Advanced CKD,830
+Education opportunities,Panel|Cohort,Panel B|Kidney failure,805
+Education opportunities,Panel|Cohort,Panel C|Advanced CKD,838
+Education opportunities,Panel|Cohort,Panel C|Kidney failure,882
+Education due per 100 member-months,Portfolio,All,16.587584025306445
+Education due per 100 member-months,Panel,Panel A,19.088221919054117
+Education due per 100 member-months,Panel,Panel B,16.162514827995256
+Education due per 100 member-months,Panel,Panel C,15.04022385449458
+Education due per 100 member-months,Month,2025-01,19.75992613111727
+Education due per 100 member-months,Month,2025-02,20.519713261648747
+Education due per 100 member-months,Month,2025-03,18.711923411662315
+Education due per 100 member-months,Month,2025-04,16.28595600676819
+Education due per 100 member-months,Month,2025-05,19.300411522633745
+Education due per 100 member-months,Month,2025-06,17.748397435897434
+Education due per 100 member-months,Month,2025-07,17.56440281030445
+Education due per 100 member-months,Month,2025-08,14.535768645357686
+Education due per 100 member-months,Month,2025-09,14.847809948032666
+Education due per 100 member-months,Month,2025-10,12.572463768115941
+Education due per 100 member-months,Month,2025-11,15.92356687898089
+Education due per 100 member-months,Month,2025-12,13.55463347164592
+Education due per 100 member-months,Cohort,Advanced CKD,14.285714285714286
+Education due per 100 member-months,Cohort,Kidney failure,19.72884525479196
+Education due per 100 member-months,Panel|Cohort,Panel A|Advanced CKD,16.10660486674392
+Education due per 100 member-months,Panel|Cohort,Panel A|Kidney failure,23.35544499723604
+Education due per 100 member-months,Panel|Cohort,Panel B|Advanced CKD,14.21719767043508
+Education due per 100 member-months,Panel|Cohort,Panel B|Kidney failure,18.817204301075268
+Education due per 100 member-months,Panel|Cohort,Panel C|Advanced CKD,12.896275777162204
+Education due per 100 member-months,Panel|Cohort,Panel C|Kidney failure,17.861482381530983
+Education completions,Portfolio,All,3535
+Education completions,Panel,Panel A,1206
+Education completions,Panel,Panel B,1131
+Education completions,Panel,Panel C,1198
+Education completions,Month,2025-01,263
+Education completions,Month,2025-02,345
+Education completions,Month,2025-03,297
+Education completions,Month,2025-04,246
+Education completions,Month,2025-05,347
+Education completions,Month,2025-06,352
+Education completions,Month,2025-07,305
+Education completions,Month,2025-08,271
+Education completions,Month,2025-09,282
+Education completions,Month,2025-10,250
+Education completions,Month,2025-11,334
+Education completions,Month,2025-12,243
+Education completions,Cohort,Advanced CKD,1801
+Education completions,Cohort,Kidney failure,1734
+Education completions,Panel|Cohort,Panel A|Advanced CKD,637
+Education completions,Panel|Cohort,Panel A|Kidney failure,569
+Education completions,Panel|Cohort,Panel B|Advanced CKD,559
+Education completions,Panel|Cohort,Panel B|Kidney failure,572
+Education completions,Panel|Cohort,Panel C|Advanced CKD,605
+Education completions,Panel|Cohort,Panel C|Kidney failure,593
+Education completion rate,Portfolio,All,0.7022248708780294
+Education completion rate,Panel,Panel A,0.7182846932698035
+Education completion rate,Panel,Panel B,0.691743119266055
+Education completion rate,Panel,Panel C,0.6965116279069767
+Education completion rate,Month,2025-01,0.6144859813084113
+Education completion rate,Month,2025-02,0.7532751091703057
+Education completion rate,Month,2025-03,0.6906976744186046
+Education completion rate,Month,2025-04,0.638961038961039
+Education completion rate,Month,2025-05,0.7398720682302772
+Education completion rate,Month,2025-06,0.7945823927765236
+Education completion rate,Month,2025-07,0.6777777777777778
+Education completion rate,Month,2025-08,0.7094240837696335
+Education completion rate,Month,2025-09,0.705
+Education completion rate,Month,2025-10,0.7204610951008645
+Education completion rate,Month,2025-11,0.7422222222222222
+Education completion rate,Month,2025-12,0.6198979591836735
+Education completion rate,Cohort,Advanced CKD,0.71982414068745
+Education completion rate,Cohort,Kidney failure,0.6848341232227488
+Education completion rate,Panel|Cohort,Panel A|Advanced CKD,0.7637889688249401
+Education completion rate,Panel|Cohort,Panel A|Kidney failure,0.6733727810650888
+Education completion rate,Panel|Cohort,Panel B|Advanced CKD,0.6734939759036145
+Education completion rate,Panel|Cohort,Panel B|Kidney failure,0.7105590062111802
+Education completion rate,Panel|Cohort,Panel C|Advanced CKD,0.7219570405727923
+Education completion rate,Panel|Cohort,Panel C|Kidney failure,0.6723356009070295
+Outstanding education opportunities,Portfolio,All,1499
+Outstanding education opportunities,Panel,Panel A,473
+Outstanding education opportunities,Panel,Panel B,504
+Outstanding education opportunities,Panel,Panel C,522
+Outstanding education opportunities,Month,2025-01,165
+Outstanding education opportunities,Month,2025-02,113
+Outstanding education opportunities,Month,2025-03,133
+Outstanding education opportunities,Month,2025-04,139
+Outstanding education opportunities,Month,2025-05,122
+Outstanding education opportunities,Month,2025-06,91
+Outstanding education opportunities,Month,2025-07,145
+Outstanding education opportunities,Month,2025-08,111
+Outstanding education opportunities,Month,2025-09,118
+Outstanding education opportunities,Month,2025-10,97
+Outstanding education opportunities,Month,2025-11,116
+Outstanding education opportunities,Month,2025-12,149
+Outstanding education opportunities,Cohort,Advanced CKD,701
+Outstanding education opportunities,Cohort,Kidney failure,798
+Outstanding education opportunities,Panel|Cohort,Panel A|Advanced CKD,197
+Outstanding education opportunities,Panel|Cohort,Panel A|Kidney failure,276
+Outstanding education opportunities,Panel|Cohort,Panel B|Advanced CKD,271
+Outstanding education opportunities,Panel|Cohort,Panel B|Kidney failure,233
+Outstanding education opportunities,Panel|Cohort,Panel C|Advanced CKD,233
+Outstanding education opportunities,Panel|Cohort,Panel C|Kidney failure,289
+Quality gaps due,Portfolio,All,3100
+Quality gaps due,Panel,Panel A,1080
+Quality gaps due,Panel,Panel B,1042
+Quality gaps due,Panel,Panel C,978
+Quality gaps due,Month,2025-01,267
+Quality gaps due,Month,2025-02,248
+Quality gaps due,Month,2025-03,294
+Quality gaps due,Month,2025-04,223
+Quality gaps due,Month,2025-05,278
+Quality gaps due,Month,2025-06,273
+Quality gaps due,Month,2025-07,273
+Quality gaps due,Month,2025-08,237
+Quality gaps due,Month,2025-09,220
+Quality gaps due,Month,2025-10,273
+Quality gaps due,Month,2025-11,247
+Quality gaps due,Month,2025-12,267
+Quality gaps due,Cohort,Advanced CKD,1563
+Quality gaps due,Cohort,Kidney failure,1537
+Quality gaps due,Panel|Cohort,Panel A|Advanced CKD,532
+Quality gaps due,Panel|Cohort,Panel A|Kidney failure,548
+Quality gaps due,Panel|Cohort,Panel B|Advanced CKD,555
+Quality gaps due,Panel|Cohort,Panel B|Kidney failure,487
+Quality gaps due,Panel|Cohort,Panel C|Advanced CKD,476
+Quality gaps due,Panel|Cohort,Panel C|Kidney failure,502
+Gap closure rate,Portfolio,All,0.6729032258064516
+Gap closure rate,Panel,Panel A,0.6777777777777778
+Gap closure rate,Panel,Panel B,0.6804222648752399
+Gap closure rate,Panel,Panel C,0.6595092024539877
+Gap closure rate,Month,2025-01,0.5730337078651685
+Gap closure rate,Month,2025-02,0.7338709677419355
+Gap closure rate,Month,2025-03,0.7380952380952381
+Gap closure rate,Month,2025-04,0.6502242152466368
+Gap closure rate,Month,2025-05,0.6762589928057554
+Gap closure rate,Month,2025-06,0.6373626373626373
+Gap closure rate,Month,2025-07,0.6227106227106227
+Gap closure rate,Month,2025-08,0.7172995780590717
+Gap closure rate,Month,2025-09,0.6863636363636364
+Gap closure rate,Month,2025-10,0.7545787545787546
+Gap closure rate,Month,2025-11,0.6437246963562753
+Gap closure rate,Month,2025-12,0.6404494382022472
+Gap closure rate,Cohort,Advanced CKD,0.6756238003838771
+Gap closure rate,Cohort,Kidney failure,0.6701366297983083
+Gap closure rate,Panel|Cohort,Panel A|Advanced CKD,0.6823308270676691
+Gap closure rate,Panel|Cohort,Panel A|Kidney failure,0.6733576642335767
+Gap closure rate,Panel|Cohort,Panel B|Advanced CKD,0.6756756756756757
+Gap closure rate,Panel|Cohort,Panel B|Kidney failure,0.6858316221765913
+Gap closure rate,Panel|Cohort,Panel C|Advanced CKD,0.6680672268907563
+Gap closure rate,Panel|Cohort,Panel C|Kidney failure,0.651394422310757
+Unresolved gaps,Portfolio,All,1014
+Unresolved gaps,Panel,Panel A,348
+Unresolved gaps,Panel,Panel B,333
+Unresolved gaps,Panel,Panel C,333
+Unresolved gaps,Month,2025-01,114
+Unresolved gaps,Month,2025-02,66
+Unresolved gaps,Month,2025-03,77
+Unresolved gaps,Month,2025-04,78
+Unresolved gaps,Month,2025-05,90
+Unresolved gaps,Month,2025-06,99
+Unresolved gaps,Month,2025-07,103
+Unresolved gaps,Month,2025-08,67
+Unresolved gaps,Month,2025-09,69
+Unresolved gaps,Month,2025-10,67
+Unresolved gaps,Month,2025-11,88
+Unresolved gaps,Month,2025-12,96
+Unresolved gaps,Cohort,Advanced CKD,507
+Unresolved gaps,Cohort,Kidney failure,507
+Unresolved gaps,Panel|Cohort,Panel A|Advanced CKD,169
+Unresolved gaps,Panel|Cohort,Panel A|Kidney failure,179
+Unresolved gaps,Panel|Cohort,Panel B|Advanced CKD,180
+Unresolved gaps,Panel|Cohort,Panel B|Kidney failure,153
+Unresolved gaps,Panel|Cohort,Panel C|Advanced CKD,158
+Unresolved gaps,Panel|Cohort,Panel C|Kidney failure,175
+Inpatient admissions,Portfolio,All,1581
+Inpatient admissions,Panel,Panel A,463
+Inpatient admissions,Panel,Panel B,516
+Inpatient admissions,Panel,Panel C,602
+Inpatient admissions,Month,2025-01,114
+Inpatient admissions,Month,2025-02,117
+Inpatient admissions,Month,2025-03,116
+Inpatient admissions,Month,2025-04,128
+Inpatient admissions,Month,2025-05,133
+Inpatient admissions,Month,2025-06,135
+Inpatient admissions,Month,2025-07,125
+Inpatient admissions,Month,2025-08,141
+Inpatient admissions,Month,2025-09,136
+Inpatient admissions,Month,2025-10,145
+Inpatient admissions,Month,2025-11,140
+Inpatient admissions,Month,2025-12,151
+Inpatient admissions,Cohort,Advanced CKD,641
+Inpatient admissions,Cohort,Kidney failure,940
+Inpatient admissions,Panel|Cohort,Panel A|Advanced CKD,195
+Inpatient admissions,Panel|Cohort,Panel A|Kidney failure,268
+Inpatient admissions,Panel|Cohort,Panel B|Advanced CKD,209
+Inpatient admissions,Panel|Cohort,Panel B|Kidney failure,307
+Inpatient admissions,Panel|Cohort,Panel C|Advanced CKD,237
+Inpatient admissions,Panel|Cohort,Panel C|Kidney failure,365
+Admissions per 1000 member-months,Portfolio,All,52.09568999604587
+Admissions per 1000 member-months,Panel,Panel A,52.63756252842201
+Admissions per 1000 member-months,Panel,Panel B,51.00830367734282
+Admissions per 1000 member-months,Panel,Panel C,52.640783490731025
+Admissions per 1000 member-months,Month,2025-01,52.63157894736842
+Admissions per 1000 member-months,Month,2025-02,52.41935483870968
+Admissions per 1000 member-months,Month,2025-03,50.478677110530896
+Admissions per 1000 member-months,Month,2025-04,54.145516074450086
+Admissions per 1000 member-months,Month,2025-05,54.732510288065846
+Admissions per 1000 member-months,Month,2025-06,54.08653846153846
+Admissions per 1000 member-months,Month,2025-07,48.79000780640125
+Admissions per 1000 member-months,Month,2025-08,53.65296803652968
+Admissions per 1000 member-months,Month,2025-09,50.482553823311065
+Admissions per 1000 member-months,Month,2025-10,52.53623188405797
+Admissions per 1000 member-months,Month,2025-11,49.53998584571833
+Admissions per 1000 member-months,Month,2025-12,52.213001383125864
+Admissions per 1000 member-months,Cohort,Advanced CKD,36.599291994975445
+Admissions per 1000 member-months,Cohort,Kidney failure,73.24294841826399
+Admissions per 1000 member-months,Panel|Cohort,Panel A|Advanced CKD,37.659327925840095
+Admissions per 1000 member-months,Panel|Cohort,Panel A|Kidney failure,74.07407407407408
+Admissions per 1000 member-months,Panel|Cohort,Panel B|Advanced CKD,35.79993148338472
+Admissions per 1000 member-months,Panel|Cohort,Panel B|Kidney failure,71.76250584385227
+Admissions per 1000 member-months,Panel|Cohort,Panel C|Advanced CKD,36.472760849492154
+Admissions per 1000 member-months,Panel|Cohort,Panel C|Kidney failure,73.91656541109761
+ED visits per 1000 member-months,Portfolio,All,97.43640437590615
+ED visits per 1000 member-months,Panel,Panel A,97.65802637562528
+ED visits per 1000 member-months,Panel,Panel B,97.0739422696718
+ED visits per 1000 member-months,Panel,Panel C,97.58656873032528
+ED visits per 1000 member-months,Month,2025-01,96.95290858725762
+ED visits per 1000 member-months,Month,2025-02,101.70250896057348
+ED visits per 1000 member-months,Month,2025-03,96.60574412532637
+ED visits per 1000 member-months,Month,2025-04,98.13874788494078
+ED visits per 1000 member-months,Month,2025-05,94.23868312757202
+ED visits per 1000 member-months,Month,2025-06,100.96153846153847
+ED visits per 1000 member-months,Month,2025-07,93.6768149882904
+ED visits per 1000 member-months,Month,2025-08,96.65144596651446
+ED visits per 1000 member-months,Month,2025-09,98.73793615441723
+ED visits per 1000 member-months,Month,2025-10,97.10144927536231
+ED visits per 1000 member-months,Month,2025-11,95.89525831564048
+ED visits per 1000 member-months,Month,2025-12,98.89349930843707
+ED visits per 1000 member-months,Cohort,Advanced CKD,76.51022039511248
+ED visits per 1000 member-months,Cohort,Kidney failure,125.9934548854605
+ED visits per 1000 member-months,Panel|Cohort,Panel A|Advanced CKD,77.05677867902665
+ED visits per 1000 member-months,Panel|Cohort,Panel A|Kidney failure,127.1420674405749
+ED visits per 1000 member-months,Panel|Cohort,Panel B|Advanced CKD,76.2247344981158
+ED visits per 1000 member-months,Panel|Cohort,Panel B|Kidney failure,125.52594670406732
+ED visits per 1000 member-months,Panel|Cohort,Panel C|Advanced CKD,76.33117882425361
+ED visits per 1000 member-months,Panel|Cohort,Panel C|Kidney failure,125.55690562980963
+Eligible discharges,Portfolio,All,1457
+Eligible discharges,Panel,Panel A,419
+Eligible discharges,Panel,Panel B,475
+Eligible discharges,Panel,Panel C,563
+Eligible discharges,Month,2025-01,111
+Eligible discharges,Month,2025-02,109
+Eligible discharges,Month,2025-03,105
+Eligible discharges,Month,2025-04,114
+Eligible discharges,Month,2025-05,118
+Eligible discharges,Month,2025-06,124
+Eligible discharges,Month,2025-07,117
+Eligible discharges,Month,2025-08,132
+Eligible discharges,Month,2025-09,128
+Eligible discharges,Month,2025-10,134
+Eligible discharges,Month,2025-11,124
+Eligible discharges,Month,2025-12,141
+Eligible discharges,Cohort,Advanced CKD,577
+Eligible discharges,Cohort,Kidney failure,880
+Eligible discharges,Panel|Cohort,Panel A|Advanced CKD,175
+Eligible discharges,Panel|Cohort,Panel A|Kidney failure,244
+Eligible discharges,Panel|Cohort,Panel B|Advanced CKD,188
+Eligible discharges,Panel|Cohort,Panel B|Kidney failure,287
+Eligible discharges,Panel|Cohort,Panel C|Advanced CKD,214
+Eligible discharges,Panel|Cohort,Panel C|Kidney failure,349
+Seven-day follow-up rate,Portfolio,All,0.5916266300617707
+Seven-day follow-up rate,Panel,Panel A,0.5560859188544153
+Seven-day follow-up rate,Panel,Panel B,0.6
+Seven-day follow-up rate,Panel,Panel C,0.61101243339254
+Seven-day follow-up rate,Month,2025-01,0.6396396396396397
+Seven-day follow-up rate,Month,2025-02,0.6697247706422018
+Seven-day follow-up rate,Month,2025-03,0.4857142857142857
+Seven-day follow-up rate,Month,2025-04,0.5789473684210527
+Seven-day follow-up rate,Month,2025-05,0.6016949152542372
+Seven-day follow-up rate,Month,2025-06,0.6209677419354839
+Seven-day follow-up rate,Month,2025-07,0.5811965811965812
+Seven-day follow-up rate,Month,2025-08,0.6212121212121212
+Seven-day follow-up rate,Month,2025-09,0.578125
+Seven-day follow-up rate,Month,2025-10,0.5298507462686567
+Seven-day follow-up rate,Month,2025-11,0.5403225806451613
+Seven-day follow-up rate,Month,2025-12,0.6453900709219859
+Seven-day follow-up rate,Cohort,Advanced CKD,0.6152512998266898
+Seven-day follow-up rate,Cohort,Kidney failure,0.5761363636363637
+Seven-day follow-up rate,Panel|Cohort,Panel A|Advanced CKD,0.64
+Seven-day follow-up rate,Panel|Cohort,Panel A|Kidney failure,0.4959016393442623
+Seven-day follow-up rate,Panel|Cohort,Panel B|Advanced CKD,0.574468085106383
+Seven-day follow-up rate,Panel|Cohort,Panel B|Kidney failure,0.6167247386759582
+Seven-day follow-up rate,Panel|Cohort,Panel C|Advanced CKD,0.6308411214953271
+Seven-day follow-up rate,Panel|Cohort,Panel C|Kidney failure,0.5988538681948424
+Discharges without timely follow-up,Portfolio,All,595
+Discharges without timely follow-up,Panel,Panel A,186
+Discharges without timely follow-up,Panel,Panel B,190
+Discharges without timely follow-up,Panel,Panel C,219
+Discharges without timely follow-up,Month,2025-01,40
+Discharges without timely follow-up,Month,2025-02,36
+Discharges without timely follow-up,Month,2025-03,54
+Discharges without timely follow-up,Month,2025-04,48
+Discharges without timely follow-up,Month,2025-05,47
+Discharges without timely follow-up,Month,2025-06,47
+Discharges without timely follow-up,Month,2025-07,49
+Discharges without timely follow-up,Month,2025-08,50
+Discharges without timely follow-up,Month,2025-09,54
+Discharges without timely follow-up,Month,2025-10,63
+Discharges without timely follow-up,Month,2025-11,57
+Discharges without timely follow-up,Month,2025-12,50
+Discharges without timely follow-up,Cohort,Advanced CKD,222
+Discharges without timely follow-up,Cohort,Kidney failure,373
+Discharges without timely follow-up,Panel|Cohort,Panel A|Advanced CKD,63
+Discharges without timely follow-up,Panel|Cohort,Panel A|Kidney failure,123
+Discharges without timely follow-up,Panel|Cohort,Panel B|Advanced CKD,80
+Discharges without timely follow-up,Panel|Cohort,Panel B|Kidney failure,110
+Discharges without timely follow-up,Panel|Cohort,Panel C|Advanced CKD,79
+Discharges without timely follow-up,Panel|Cohort,Panel C|Kidney failure,140
+Index discharges with return,Portfolio,All,294
+Index discharges with return,Panel,Panel A,80
+Index discharges with return,Panel,Panel B,99
+Index discharges with return,Panel,Panel C,115
+Index discharges with return,Month,2025-01,27
+Index discharges with return,Month,2025-02,22
+Index discharges with return,Month,2025-03,22
+Index discharges with return,Month,2025-04,20
+Index discharges with return,Month,2025-05,24
+Index discharges with return,Month,2025-06,26
+Index discharges with return,Month,2025-07,27
+Index discharges with return,Month,2025-08,25
+Index discharges with return,Month,2025-09,23
+Index discharges with return,Month,2025-10,30
+Index discharges with return,Month,2025-11,21
+Index discharges with return,Month,2025-12,27
+Index discharges with return,Cohort,Advanced CKD,117
+Index discharges with return,Cohort,Kidney failure,177
+Index discharges with return,Panel|Cohort,Panel A|Advanced CKD,34
+Index discharges with return,Panel|Cohort,Panel A|Kidney failure,46
+Index discharges with return,Panel|Cohort,Panel B|Advanced CKD,40
+Index discharges with return,Panel|Cohort,Panel B|Kidney failure,59
+Index discharges with return,Panel|Cohort,Panel C|Advanced CKD,43
+Index discharges with return,Panel|Cohort,Panel C|Kidney failure,72
+Observed 30-day return rate,Portfolio,All,0.20178448867536034
+Observed 30-day return rate,Panel,Panel A,0.1909307875894988
+Observed 30-day return rate,Panel,Panel B,0.20842105263157895
+Observed 30-day return rate,Panel,Panel C,0.20426287744227353
+Observed 30-day return rate,Month,2025-01,0.24324324324324326
+Observed 30-day return rate,Month,2025-02,0.2018348623853211
+Observed 30-day return rate,Month,2025-03,0.20952380952380953
+Observed 30-day return rate,Month,2025-04,0.17543859649122806
+Observed 30-day return rate,Month,2025-05,0.2033898305084746
+Observed 30-day return rate,Month,2025-06,0.20967741935483872
+Observed 30-day return rate,Month,2025-07,0.23076923076923078
+Observed 30-day return rate,Month,2025-08,0.1893939393939394
+Observed 30-day return rate,Month,2025-09,0.1796875
+Observed 30-day return rate,Month,2025-10,0.22388059701492538
+Observed 30-day return rate,Month,2025-11,0.1693548387096774
+Observed 30-day return rate,Month,2025-12,0.19148936170212766
+Observed 30-day return rate,Cohort,Advanced CKD,0.2027729636048527
+Observed 30-day return rate,Cohort,Kidney failure,0.20113636363636364
+Observed 30-day return rate,Panel|Cohort,Panel A|Advanced CKD,0.19428571428571428
+Observed 30-day return rate,Panel|Cohort,Panel A|Kidney failure,0.1885245901639344
+Observed 30-day return rate,Panel|Cohort,Panel B|Advanced CKD,0.2127659574468085
+Observed 30-day return rate,Panel|Cohort,Panel B|Kidney failure,0.20557491289198607
+Observed 30-day return rate,Panel|Cohort,Panel C|Advanced CKD,0.20093457943925233
+Observed 30-day return rate,Panel|Cohort,Panel C|Kidney failure,0.20630372492836677
+Discharges without return,Portfolio,All,1163
+Discharges without return,Panel,Panel A,339
+Discharges without return,Panel,Panel B,376
+Discharges without return,Panel,Panel C,448
+Discharges without return,Month,2025-01,84
+Discharges without return,Month,2025-02,87
+Discharges without return,Month,2025-03,83
+Discharges without return,Month,2025-04,94
+Discharges without return,Month,2025-05,94
+Discharges without return,Month,2025-06,98
+Discharges without return,Month,2025-07,90
+Discharges without return,Month,2025-08,107
+Discharges without return,Month,2025-09,105
+Discharges without return,Month,2025-10,104
+Discharges without return,Month,2025-11,103
+Discharges without return,Month,2025-12,114
+Discharges without return,Cohort,Advanced CKD,460
+Discharges without return,Cohort,Kidney failure,703
+Discharges without return,Panel|Cohort,Panel A|Advanced CKD,141
+Discharges without return,Panel|Cohort,Panel A|Kidney failure,198
+Discharges without return,Panel|Cohort,Panel B|Advanced CKD,148
+Discharges without return,Panel|Cohort,Panel B|Kidney failure,228
+Discharges without return,Panel|Cohort,Panel C|Advanced CKD,171
+Discharges without return,Panel|Cohort,Panel C|Kidney failure,277
+Medical plan payments,Portfolio,All,37948393
+Medical plan payments,Panel,Panel A,10979807
+Medical plan payments,Panel,Panel B,12684423
+Medical plan payments,Panel,Panel C,14284163
+Medical plan payments,Month,2025-01,2722460
+Medical plan payments,Month,2025-02,2803471
+Medical plan payments,Month,2025-03,2815123
+Medical plan payments,Month,2025-04,2922530
+Medical plan payments,Month,2025-05,3016370
+Medical plan payments,Month,2025-06,3231668
+Medical plan payments,Month,2025-07,3245193
+Medical plan payments,Month,2025-08,3259387
+Medical plan payments,Month,2025-09,3380561
+Medical plan payments,Month,2025-10,3474885
+Medical plan payments,Month,2025-11,3550711
+Medical plan payments,Month,2025-12,3526034
+Medical plan payments,Cohort,Advanced CKD,18146403
+Medical plan payments,Cohort,Kidney failure,19801990
+Medical plan payments,Panel|Cohort,Panel A|Advanced CKD,5369089
+Medical plan payments,Panel|Cohort,Panel A|Kidney failure,5610718
+Medical plan payments,Panel|Cohort,Panel B|Advanced CKD,6100352
+Medical plan payments,Panel|Cohort,Panel B|Kidney failure,6584071
+Medical plan payments,Panel|Cohort,Panel C|Advanced CKD,6676962
+Medical plan payments,Panel|Cohort,Panel C|Kidney failure,7607201
+Medical paid PMPM,Portfolio,All,1250.4413140898905
+Medical paid PMPM,Panel,Panel A,1248.2727376080036
+Medical paid PMPM,Panel,Panel B,1253.89709371293
+Medical paid PMPM,Panel,Panel C,1249.0523784540048
+Medical paid PMPM,Month,2025-01,1256.9067405355495
+Medical paid PMPM,Month,2025-02,1256.035394265233
+Medical paid PMPM,Month,2025-03,1225.0317667536988
+Medical paid PMPM,Month,2025-04,1236.2648054145516
+Medical paid PMPM,Month,2025-05,1241.3045267489713
+Medical paid PMPM,Month,2025-06,1294.738782051282
+Medical paid PMPM,Month,2025-07,1266.6639344262296
+Medical paid PMPM,Month,2025-08,1240.253805175038
+Medical paid PMPM,Month,2025-09,1254.8481811432814
+Medical paid PMPM,Month,2025-10,1259.016304347826
+Medical paid PMPM,Month,2025-11,1256.4440905874028
+Medical paid PMPM,Month,2025-12,1219.2372060857538
+Medical paid PMPM,Cohort,Advanced CKD,1036.1084275436795
+Medical paid PMPM,Cohort,Kidney failure,1542.9320554776375
+Medical paid PMPM,Panel|Cohort,Panel A|Advanced CKD,1036.9040169949787
+Medical paid PMPM,Panel|Cohort,Panel A|Kidney failure,1550.778883360973
+Medical paid PMPM,Panel|Cohort,Panel B|Advanced CKD,1044.9386776293252
+Medical paid PMPM,Panel|Cohort,Panel B|Kidney failure,1539.0535296867695
+Medical paid PMPM,Panel|Cohort,Panel C|Advanced CKD,1027.5410895660202
+Medical paid PMPM,Panel|Cohort,Panel C|Kidney failure,1540.5429323612798
+Other medical paid PMPM,Portfolio,All,893.3419994727824
+Other medical paid PMPM,Panel,Panel A,876.8706230104593
+Other medical paid PMPM,Panel,Panel B,899.8253262158956
+Other medical paid PMPM,Panel,Panel C,900.2759706190976
+Other medical paid PMPM,Month,2025-01,912.6925207756233
+Other medical paid PMPM,Month,2025-02,900.456541218638
+Other medical paid PMPM,Month,2025-03,888.6257615317668
+Other medical paid PMPM,Month,2025-04,875.9602368866329
+Other medical paid PMPM,Month,2025-05,871.2740740740741
+Other medical paid PMPM,Month,2025-06,920.9090544871794
+Other medical paid PMPM,Month,2025-07,925.8309914129586
+Other medical paid PMPM,Month,2025-08,882.2754946727549
+Other medical paid PMPM,Month,2025-09,896.1180400890869
+Other medical paid PMPM,Month,2025-10,872.6833333333333
+Other medical paid PMPM,Month,2025-11,912.7165605095541
+Other medical paid PMPM,Month,2025-12,865.5363070539419
+Other medical paid PMPM,Cohort,Advanced CKD,779.1922462030376
+Other medical paid PMPM,Cohort,Kidney failure,1049.1171887174692
+Other medical paid PMPM,Panel|Cohort,Panel A|Advanced CKD,778.4691000386249
+Other medical paid PMPM,Panel|Cohort,Panel A|Kidney failure,1017.7006633499171
+Other medical paid PMPM,Panel|Cohort,Panel B|Advanced CKD,792.7137718396712
+Other medical paid PMPM,Panel|Cohort,Panel B|Kidney failure,1045.9957924263674
+Other medical paid PMPM,Panel|Cohort,Panel C|Advanced CKD,767.6203447214527
+Other medical paid PMPM,Panel|Cohort,Panel C|Kidney failure,1074.8398136897529
+Inpatient plan payments,Portfolio,All,10837250
+Inpatient plan payments,Panel,Panel A,3266853
+Inpatient plan payments,Panel,Panel B,3581790
+Inpatient plan payments,Panel,Panel C,3988607
+Inpatient plan payments,Month,2025-01,745568
+Inpatient plan payments,Month,2025-02,793652
+Inpatient plan payments,Month,2025-03,773061
+Inpatient plan payments,Month,2025-04,851760
+Inpatient plan payments,Month,2025-05,899174
+Inpatient plan payments,Month,2025-06,933079
+Inpatient plan payments,Month,2025-07,873214
+Inpatient plan payments,Month,2025-08,940767
+Inpatient plan payments,Month,2025-09,966419
+Inpatient plan payments,Month,2025-10,1066279
+Inpatient plan payments,Month,2025-11,971374
+Inpatient plan payments,Month,2025-12,1022903
+Inpatient plan payments,Cohort,Advanced CKD,4499630
+Inpatient plan payments,Cohort,Kidney failure,6337620
+Inpatient plan payments,Panel|Cohort,Panel A|Advanced CKD,1338176
+Inpatient plan payments,Panel|Cohort,Panel A|Kidney failure,1928677
+Inpatient plan payments,Panel|Cohort,Panel B|Advanced CKD,1472489
+Inpatient plan payments,Panel|Cohort,Panel B|Kidney failure,2109301
+Inpatient plan payments,Panel|Cohort,Panel C|Advanced CKD,1688965
+Inpatient plan payments,Panel|Cohort,Panel C|Kidney failure,2299642
+Paid per inpatient admission,Portfolio,All,6854.680581910184
+Paid per inpatient admission,Panel,Panel A,7055.838012958963
+Paid per inpatient admission,Panel,Panel B,6941.453488372093
+Paid per inpatient admission,Panel,Panel C,6625.593023255814
+Paid per inpatient admission,Month,2025-01,6540.070175438596
+Paid per inpatient admission,Month,2025-02,6783.350427350428
+Paid per inpatient admission,Month,2025-03,6664.318965517241
+Paid per inpatient admission,Month,2025-04,6654.375
+Paid per inpatient admission,Month,2025-05,6760.706766917293
+Paid per inpatient admission,Month,2025-06,6911.696296296296
+Paid per inpatient admission,Month,2025-07,6985.712
+Paid per inpatient admission,Month,2025-08,6672.106382978724
+Paid per inpatient admission,Month,2025-09,7106.02205882353
+Paid per inpatient admission,Month,2025-10,7353.648275862069
+Paid per inpatient admission,Month,2025-11,6938.385714285714
+Paid per inpatient admission,Month,2025-12,6774.192052980133
+Paid per inpatient admission,Cohort,Advanced CKD,7019.703588143526
+Paid per inpatient admission,Cohort,Kidney failure,6742.148936170212
+Paid per inpatient admission,Panel|Cohort,Panel A|Advanced CKD,6862.441025641026
+Paid per inpatient admission,Panel|Cohort,Panel A|Kidney failure,7196.555970149254
+Paid per inpatient admission,Panel|Cohort,Panel B|Advanced CKD,7045.401913875598
+Paid per inpatient admission,Panel|Cohort,Panel B|Kidney failure,6870.687296416938
+Paid per inpatient admission,Panel|Cohort,Panel C|Advanced CKD,7126.434599156119
+Paid per inpatient admission,Panel|Cohort,Panel C|Kidney failure,6300.38904109589
+Inpatient paid PMPM,Portfolio,All,357.09931461710823
+Inpatient paid PMPM,Panel,Panel A,371.4021145975443
+Inpatient paid PMPM,Panel,Panel B,354.0717674970344
+Inpatient paid PMPM,Panel,Panel C,348.77640783490733
+Inpatient paid PMPM,Month,2025-01,344.21421975992615
+Inpatient paid PMPM,Month,2025-02,355.578853046595
+Inpatient paid PMPM,Month,2025-03,336.4060052219321
+Inpatient paid PMPM,Month,2025-04,360.3045685279188
+Inpatient paid PMPM,Month,2025-05,370.0304526748971
+Inpatient paid PMPM,Month,2025-06,373.82972756410254
+Inpatient paid PMPM,Month,2025-07,340.8329430132709
+Inpatient paid PMPM,Month,2025-08,357.9783105022831
+Inpatient paid PMPM,Month,2025-09,358.7301410541945
+Inpatient paid PMPM,Month,2025-10,386.3329710144927
+Inpatient paid PMPM,Month,2025-11,343.72753007784854
+Inpatient paid PMPM,Month,2025-12,353.7008990318119
+Inpatient paid PMPM,Cohort,Advanced CKD,256.9161813406418
+Inpatient paid PMPM,Cohort,Kidney failure,493.8148667601683
+Inpatient paid PMPM,Panel|Cohort,Panel A|Advanced CKD,258.4349169563538
+Inpatient paid PMPM,Panel|Cohort,Panel A|Kidney failure,533.0782200110558
+Inpatient paid PMPM,Panel|Cohort,Panel B|Advanced CKD,252.224905789654
+Inpatient paid PMPM,Panel|Cohort,Panel B|Kidney failure,493.05773726040206
+Inpatient paid PMPM,Panel|Cohort,Panel C|Advanced CKD,259.92074484456754
+Inpatient paid PMPM,Panel|Cohort,Panel C|Kidney failure,465.7031186715269
+Finalized claims,Portfolio,All,55401
+Finalized claims,Panel,Panel A,18569
+Finalized claims,Panel,Panel B,18075
+Finalized claims,Panel,Panel C,18757
+Finalized claims,Month,2025-01,4351
+Finalized claims,Month,2025-02,4289
+Finalized claims,Month,2025-03,4712
+Finalized claims,Month,2025-04,4498
+Finalized claims,Month,2025-05,4810
+Finalized claims,Month,2025-06,5072
+Finalized claims,Month,2025-07,4751
+Finalized claims,Month,2025-08,4756
+Finalized claims,Month,2025-09,4688
+Finalized claims,Month,2025-10,4877
+Finalized claims,Month,2025-11,4114
+Finalized claims,Month,2025-12,4483
+Finalized claims,Cohort,Advanced CKD,27546
+Finalized claims,Cohort,Kidney failure,27855
+Finalized claims,Panel|Cohort,Panel A|Advanced CKD,9516
+Finalized claims,Panel|Cohort,Panel A|Kidney failure,9053
+Finalized claims,Panel|Cohort,Panel B|Advanced CKD,8823
+Finalized claims,Panel|Cohort,Panel B|Kidney failure,9252
+Finalized claims,Panel|Cohort,Panel C|Advanced CKD,9207
+Finalized claims,Panel|Cohort,Panel C|Kidney failure,9550
+Fully denied claims,Portfolio,All,2775
+Fully denied claims,Panel,Panel A,917
+Fully denied claims,Panel,Panel B,897
+Fully denied claims,Panel,Panel C,961
+Fully denied claims,Month,2025-01,204
+Fully denied claims,Month,2025-02,221
+Fully denied claims,Month,2025-03,186
+Fully denied claims,Month,2025-04,198
+Fully denied claims,Month,2025-05,290
+Fully denied claims,Month,2025-06,258
+Fully denied claims,Month,2025-07,238
+Fully denied claims,Month,2025-08,235
+Fully denied claims,Month,2025-09,261
+Fully denied claims,Month,2025-10,206
+Fully denied claims,Month,2025-11,228
+Fully denied claims,Month,2025-12,250
+Fully denied claims,Cohort,Advanced CKD,1360
+Fully denied claims,Cohort,Kidney failure,1415
+Fully denied claims,Panel|Cohort,Panel A|Advanced CKD,412
+Fully denied claims,Panel|Cohort,Panel A|Kidney failure,505
+Fully denied claims,Panel|Cohort,Panel B|Advanced CKD,400
+Fully denied claims,Panel|Cohort,Panel B|Kidney failure,497
+Fully denied claims,Panel|Cohort,Panel C|Advanced CKD,548
+Fully denied claims,Panel|Cohort,Panel C|Kidney failure,413
+Final denial rate,Portfolio,All,0.05008934856771539
+Final denial rate,Panel,Panel A,0.04938338090365663
+Final denial rate,Panel,Panel B,0.04962655601659751
+Final denial rate,Panel,Panel C,0.05123420589646532
+Final denial rate,Month,2025-01,0.04688577338542864
+Final denial rate,Month,2025-02,0.0515271625087433
+Final denial rate,Month,2025-03,0.039473684210526314
+Final denial rate,Month,2025-04,0.044019564250778125
+Final denial rate,Month,2025-05,0.060291060291060294
+Final denial rate,Month,2025-06,0.050867507886435334
+Final denial rate,Month,2025-07,0.0500947169017049
+Final denial rate,Month,2025-08,0.04941126997476871
+Final denial rate,Month,2025-09,0.0556740614334471
+Final denial rate,Month,2025-10,0.04223908140250154
+Final denial rate,Month,2025-11,0.05542051531356344
+Final denial rate,Month,2025-12,0.05576622797233995
+Final denial rate,Cohort,Advanced CKD,0.04937195963116242
+Final denial rate,Cohort,Kidney failure,0.05079877939328666
+Final denial rate,Panel|Cohort,Panel A|Advanced CKD,0.04329550231189575
+Final denial rate,Panel|Cohort,Panel A|Kidney failure,0.05578261349828786
+Final denial rate,Panel|Cohort,Panel B|Advanced CKD,0.04533605349654313
+Final denial rate,Panel|Cohort,Panel B|Kidney failure,0.0537181150021617
+Final denial rate,Panel|Cohort,Panel C|Advanced CKD,0.05951993048767242
+Final denial rate,Panel|Cohort,Panel C|Kidney failure,0.04324607329842932
+Incoming requests,Portfolio,All,450
+Incoming requests,Panel,Panel A,151
+Incoming requests,Panel,Panel B,146
+Incoming requests,Panel,Panel C,153
+Incoming requests,Month,2025-01,37
+Incoming requests,Month,2025-02,32
+Incoming requests,Month,2025-03,33
+Incoming requests,Month,2025-04,29
+Incoming requests,Month,2025-05,31
+Incoming requests,Month,2025-06,33
+Incoming requests,Month,2025-07,40
+Incoming requests,Month,2025-08,45
+Incoming requests,Month,2025-09,41
+Incoming requests,Month,2025-10,49
+Incoming requests,Month,2025-11,47
+Incoming requests,Month,2025-12,33
+On-time delivery rate,Portfolio,All,0.7204030226700252
+On-time delivery rate,Panel,Panel A,0.7686567164179104
+On-time delivery rate,Panel,Panel B,0.7480314960629921
+On-time delivery rate,Panel,Panel C,0.6470588235294118
+On-time delivery rate,Month,2025-01,0.6296296296296297
+On-time delivery rate,Month,2025-02,0.7692307692307693
+On-time delivery rate,Month,2025-03,0.717948717948718
+On-time delivery rate,Month,2025-04,0.475
+On-time delivery rate,Month,2025-05,0.8529411764705882
+On-time delivery rate,Month,2025-06,0.7837837837837838
+On-time delivery rate,Month,2025-07,0.6
+On-time delivery rate,Month,2025-08,0.76
+On-time delivery rate,Month,2025-09,0.8947368421052632
+On-time delivery rate,Month,2025-10,0.8666666666666667
+On-time delivery rate,Month,2025-11,0.65625
+On-time delivery rate,Month,2025-12,0.6666666666666666
+Mean review days,Portfolio,All,3.884130982367758
+Mean review days,Panel,Panel A,3.462686567164179
+Mean review days,Panel,Panel B,4.4015748031496065
+Mean review days,Panel,Panel C,3.8161764705882355
+Mean review days,Month,2025-01,5.7407407407407405
+Mean review days,Month,2025-02,4.0
+Mean review days,Month,2025-03,3.717948717948718
+Mean review days,Month,2025-04,3.775
+Mean review days,Month,2025-05,3.2941176470588234
+Mean review days,Month,2025-06,3.27027027027027
+Mean review days,Month,2025-07,4.333333333333333
+Mean review days,Month,2025-08,4.56
+Mean review days,Month,2025-09,5.184210526315789
+Mean review days,Month,2025-10,2.3
+Mean review days,Month,2025-11,3.6875
+Mean review days,Month,2025-12,3.230769230769231
+Kidney failure member-months,Portfolio,All,12834
+Kidney failure member-months,Panel,Panel A,3618
+Kidney failure member-months,Panel,Panel B,4278
+Kidney failure member-months,Panel,Panel C,4938
+Kidney failure member-months,Month,2025-01,888
+Kidney failure member-months,Month,2025-02,921
+Kidney failure member-months,Month,2025-03,954
+Kidney failure member-months,Month,2025-04,987
+Kidney failure member-months,Month,2025-05,1020
+Kidney failure member-months,Month,2025-06,1053
+Kidney failure member-months,Month,2025-07,1086
+Kidney failure member-months,Month,2025-08,1119
+Kidney failure member-months,Month,2025-09,1152
+Kidney failure member-months,Month,2025-10,1185
+Kidney failure member-months,Month,2025-11,1218
+Kidney failure member-months,Month,2025-12,1251
+Kidney failure member-months,Cohort,Advanced CKD,0
+Kidney failure member-months,Cohort,Kidney failure,12834
+Kidney failure member-months,Panel|Cohort,Panel A|Advanced CKD,0
+Kidney failure member-months,Panel|Cohort,Panel A|Kidney failure,3618
+Kidney failure member-months,Panel|Cohort,Panel B|Advanced CKD,0
+Kidney failure member-months,Panel|Cohort,Panel B|Kidney failure,4278
+Kidney failure member-months,Panel|Cohort,Panel C|Advanced CKD,0
+Kidney failure member-months,Panel|Cohort,Panel C|Kidney failure,4938
+Education incomplete rate,Portfolio,All,0.2977751291219706
+Education incomplete rate,Panel,Panel A,0.28171530673019657
+Education incomplete rate,Panel,Panel B,0.30825688073394497
+Education incomplete rate,Panel,Panel C,0.30348837209302326
+Education incomplete rate,Month,2025-01,0.3855140186915888
+Education incomplete rate,Month,2025-02,0.24672489082969432
+Education incomplete rate,Month,2025-03,0.30930232558139537
+Education incomplete rate,Month,2025-04,0.36103896103896105
+Education incomplete rate,Month,2025-05,0.2601279317697228
+Education incomplete rate,Month,2025-06,0.2054176072234763
+Education incomplete rate,Month,2025-07,0.32222222222222224
+Education incomplete rate,Month,2025-08,0.2905759162303665
+Education incomplete rate,Month,2025-09,0.295
+Education incomplete rate,Month,2025-10,0.27953890489913547
+Education incomplete rate,Month,2025-11,0.2577777777777778
+Education incomplete rate,Month,2025-12,0.38010204081632654
+Education incomplete rate,Cohort,Advanced CKD,0.28017585931254996
+Education incomplete rate,Cohort,Kidney failure,0.31516587677725116
+Education incomplete rate,Panel|Cohort,Panel A|Advanced CKD,0.23621103117505995
+Education incomplete rate,Panel|Cohort,Panel A|Kidney failure,0.32662721893491126
+Education incomplete rate,Panel|Cohort,Panel B|Advanced CKD,0.3265060240963855
+Education incomplete rate,Panel|Cohort,Panel B|Kidney failure,0.2894409937888199
+Education incomplete rate,Panel|Cohort,Panel C|Advanced CKD,0.27804295942720764
+Education incomplete rate,Panel|Cohort,Panel C|Kidney failure,0.3276643990929705
+Quality gaps completed,Portfolio,All,2086
+Quality gaps completed,Panel,Panel A,732
+Quality gaps completed,Panel,Panel B,709
+Quality gaps completed,Panel,Panel C,645
+Quality gaps completed,Month,2025-01,153
+Quality gaps completed,Month,2025-02,182
+Quality gaps completed,Month,2025-03,217
+Quality gaps completed,Month,2025-04,145
+Quality gaps completed,Month,2025-05,188
+Quality gaps completed,Month,2025-06,174
+Quality gaps completed,Month,2025-07,170
+Quality gaps completed,Month,2025-08,170
+Quality gaps completed,Month,2025-09,151
+Quality gaps completed,Month,2025-10,206
+Quality gaps completed,Month,2025-11,159
+Quality gaps completed,Month,2025-12,171
+Quality gaps completed,Cohort,Advanced CKD,1056
+Quality gaps completed,Cohort,Kidney failure,1030
+Quality gaps completed,Panel|Cohort,Panel A|Advanced CKD,363
+Quality gaps completed,Panel|Cohort,Panel A|Kidney failure,369
+Quality gaps completed,Panel|Cohort,Panel B|Advanced CKD,375
+Quality gaps completed,Panel|Cohort,Panel B|Kidney failure,334
+Quality gaps completed,Panel|Cohort,Panel C|Advanced CKD,318
+Quality gaps completed,Panel|Cohort,Panel C|Kidney failure,327
+Emergency visits,Portfolio,All,2957
+Emergency visits,Panel,Panel A,859
+Emergency visits,Panel,Panel B,982
+Emergency visits,Panel,Panel C,1116
+Emergency visits,Month,2025-01,210
+Emergency visits,Month,2025-02,227
+Emergency visits,Month,2025-03,222
+Emergency visits,Month,2025-04,232
+Emergency visits,Month,2025-05,229
+Emergency visits,Month,2025-06,252
+Emergency visits,Month,2025-07,240
+Emergency visits,Month,2025-08,254
+Emergency visits,Month,2025-09,266
+Emergency visits,Month,2025-10,268
+Emergency visits,Month,2025-11,271
+Emergency visits,Month,2025-12,286
+Emergency visits,Cohort,Advanced CKD,1340
+Emergency visits,Cohort,Kidney failure,1617
+Emergency visits,Panel|Cohort,Panel A|Advanced CKD,399
+Emergency visits,Panel|Cohort,Panel A|Kidney failure,460
+Emergency visits,Panel|Cohort,Panel B|Advanced CKD,445
+Emergency visits,Panel|Cohort,Panel B|Kidney failure,537
+Emergency visits,Panel|Cohort,Panel C|Advanced CKD,496
+Emergency visits,Panel|Cohort,Panel C|Kidney failure,620
+Timely follow-up completions,Portfolio,All,862
+Timely follow-up completions,Panel,Panel A,233
+Timely follow-up completions,Panel,Panel B,285
+Timely follow-up completions,Panel,Panel C,344
+Timely follow-up completions,Month,2025-01,71
+Timely follow-up completions,Month,2025-02,73
+Timely follow-up completions,Month,2025-03,51
+Timely follow-up completions,Month,2025-04,66
+Timely follow-up completions,Month,2025-05,71
+Timely follow-up completions,Month,2025-06,77
+Timely follow-up completions,Month,2025-07,68
+Timely follow-up completions,Month,2025-08,82
+Timely follow-up completions,Month,2025-09,74
+Timely follow-up completions,Month,2025-10,71
+Timely follow-up completions,Month,2025-11,67
+Timely follow-up completions,Month,2025-12,91
+Timely follow-up completions,Cohort,Advanced CKD,355
+Timely follow-up completions,Cohort,Kidney failure,507
+Timely follow-up completions,Panel|Cohort,Panel A|Advanced CKD,112
+Timely follow-up completions,Panel|Cohort,Panel A|Kidney failure,121
+Timely follow-up completions,Panel|Cohort,Panel B|Advanced CKD,108
+Timely follow-up completions,Panel|Cohort,Panel B|Kidney failure,177
+Timely follow-up completions,Panel|Cohort,Panel C|Advanced CKD,135
+Timely follow-up completions,Panel|Cohort,Panel C|Kidney failure,209
+Observed no-return share,Portfolio,All,0.7982155113246396
+Observed no-return share,Panel,Panel A,0.8090692124105012
+Observed no-return share,Panel,Panel B,0.791578947368421
+Observed no-return share,Panel,Panel C,0.7957371225577264
+Observed no-return share,Month,2025-01,0.7567567567567568
+Observed no-return share,Month,2025-02,0.7981651376146789
+Observed no-return share,Month,2025-03,0.7904761904761904
+Observed no-return share,Month,2025-04,0.8245614035087719
+Observed no-return share,Month,2025-05,0.7966101694915254
+Observed no-return share,Month,2025-06,0.7903225806451613
+Observed no-return share,Month,2025-07,0.7692307692307693
+Observed no-return share,Month,2025-08,0.8106060606060606
+Observed no-return share,Month,2025-09,0.8203125
+Observed no-return share,Month,2025-10,0.7761194029850746
+Observed no-return share,Month,2025-11,0.8306451612903226
+Observed no-return share,Month,2025-12,0.8085106382978723
+Observed no-return share,Cohort,Advanced CKD,0.7972270363951474
+Observed no-return share,Cohort,Kidney failure,0.7988636363636363
+Observed no-return share,Panel|Cohort,Panel A|Advanced CKD,0.8057142857142857
+Observed no-return share,Panel|Cohort,Panel A|Kidney failure,0.8114754098360656
+Observed no-return share,Panel|Cohort,Panel B|Advanced CKD,0.7872340425531915
+Observed no-return share,Panel|Cohort,Panel B|Kidney failure,0.794425087108014
+Observed no-return share,Panel|Cohort,Panel C|Advanced CKD,0.7990654205607477
+Observed no-return share,Panel|Cohort,Panel C|Kidney failure,0.7936962750716332
+Inpatient share of medical paid,Portfolio,All,0.2855786277959122
+Inpatient share of medical paid,Panel,Panel A,0.2975328254859125
+Inpatient share of medical paid,Panel,Panel B,0.28237705412378633
+Inpatient share of medical paid,Panel,Panel C,0.27923281189104326
+Inpatient share of medical paid,Month,2025-01,0.2738582017733961
+Inpatient share of medical paid,Month,2025-02,0.2830962046691405
+Inpatient share of medical paid,Month,2025-03,0.27461002592071465
+Inpatient share of medical paid,Month,2025-04,0.29144611004848536
+Inpatient share of medical paid,Month,2025-05,0.2980980450011106
+Inpatient share of medical paid,Month,2025-06,0.2887298447736587
+Inpatient share of medical paid,Month,2025-07,0.2690792196334702
+Inpatient share of medical paid,Month,2025-08,0.2886331080046647
+Inpatient share of medical paid,Month,2025-09,0.2858753325261695
+Inpatient share of medical paid,Month,2025-10,0.30685303254640084
+Inpatient share of medical paid,Month,2025-11,0.2735716874732976
+Inpatient share of medical paid,Month,2025-12,0.2901001521823102
+Inpatient share of medical paid,Cohort,Advanced CKD,0.24796264030948723
+Inpatient share of medical paid,Cohort,Kidney failure,0.3200496515754225
+Inpatient share of medical paid,Panel|Cohort,Panel A|Advanced CKD,0.2492370679644163
+Inpatient share of medical paid,Panel|Cohort,Panel A|Kidney failure,0.34374869669086916
+Inpatient share of medical paid,Panel|Cohort,Panel B|Advanced CKD,0.24137771066325353
+Inpatient share of medical paid,Panel|Cohort,Panel B|Kidney failure,0.32036425488121256
+Inpatient share of medical paid,Panel|Cohort,Panel C|Advanced CKD,0.2529541129633507
+Inpatient share of medical paid,Panel|Cohort,Panel C|Kidney failure,0.30229804628535517
+Non-inpatient plan payments,Portfolio,All,27111143
+Non-inpatient plan payments,Panel,Panel A,7712954
+Non-inpatient plan payments,Panel,Panel B,9102633
+Non-inpatient plan payments,Panel,Panel C,10295556
+Non-inpatient plan payments,Month,2025-01,1976892
+Non-inpatient plan payments,Month,2025-02,2009819
+Non-inpatient plan payments,Month,2025-03,2042062
+Non-inpatient plan payments,Month,2025-04,2070770
+Non-inpatient plan payments,Month,2025-05,2117196
+Non-inpatient plan payments,Month,2025-06,2298589
+Non-inpatient plan payments,Month,2025-07,2371979
+Non-inpatient plan payments,Month,2025-08,2318620
+Non-inpatient plan payments,Month,2025-09,2414142
+Non-inpatient plan payments,Month,2025-10,2408606
+Non-inpatient plan payments,Month,2025-11,2579337
+Non-inpatient plan payments,Month,2025-12,2503131
+Non-inpatient plan payments,Cohort,Advanced CKD,13646773
+Non-inpatient plan payments,Cohort,Kidney failure,13464370
+Non-inpatient plan payments,Panel|Cohort,Panel A|Advanced CKD,4030913
+Non-inpatient plan payments,Panel|Cohort,Panel A|Kidney failure,3682041
+Non-inpatient plan payments,Panel|Cohort,Panel B|Advanced CKD,4627863
+Non-inpatient plan payments,Panel|Cohort,Panel B|Kidney failure,4474770
+Non-inpatient plan payments,Panel|Cohort,Panel C|Advanced CKD,4987997
+Non-inpatient plan payments,Panel|Cohort,Panel C|Kidney failure,5307559
+Claims with payable lines,Portfolio,All,52626
+Claims with payable lines,Panel,Panel A,17652
+Claims with payable lines,Panel,Panel B,17178
+Claims with payable lines,Panel,Panel C,17796
+Claims with payable lines,Month,2025-01,4147
+Claims with payable lines,Month,2025-02,4068
+Claims with payable lines,Month,2025-03,4526
+Claims with payable lines,Month,2025-04,4300
+Claims with payable lines,Month,2025-05,4520
+Claims with payable lines,Month,2025-06,4814
+Claims with payable lines,Month,2025-07,4513
+Claims with payable lines,Month,2025-08,4521
+Claims with payable lines,Month,2025-09,4427
+Claims with payable lines,Month,2025-10,4671
+Claims with payable lines,Month,2025-11,3886
+Claims with payable lines,Month,2025-12,4233
+Claims with payable lines,Cohort,Advanced CKD,26186
+Claims with payable lines,Cohort,Kidney failure,26440
+Claims with payable lines,Panel|Cohort,Panel A|Advanced CKD,9104
+Claims with payable lines,Panel|Cohort,Panel A|Kidney failure,8548
+Claims with payable lines,Panel|Cohort,Panel B|Advanced CKD,8423
+Claims with payable lines,Panel|Cohort,Panel B|Kidney failure,8755
+Claims with payable lines,Panel|Cohort,Panel C|Advanced CKD,8659
+Claims with payable lines,Panel|Cohort,Panel C|Kidney failure,9137
+Completed deliverables,Portfolio,All,397
+Completed deliverables,Panel,Panel A,134
+Completed deliverables,Panel,Panel B,127
+Completed deliverables,Panel,Panel C,136
+Completed deliverables,Month,2025-01,27
+Completed deliverables,Month,2025-02,26
+Completed deliverables,Month,2025-03,39
+Completed deliverables,Month,2025-04,40
+Completed deliverables,Month,2025-05,34
+Completed deliverables,Month,2025-06,37
+Completed deliverables,Month,2025-07,30
+Completed deliverables,Month,2025-08,25
+Completed deliverables,Month,2025-09,38
+Completed deliverables,Month,2025-10,30
+Completed deliverables,Month,2025-11,32
+Completed deliverables,Month,2025-12,39

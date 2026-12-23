@@ -1,0 +1,31 @@
+Page,Measure,Formula on summed inputs,Cohort definition,Table,Display format
+Attributed population,Attributed member-months,MemberMonths,Member-months count one covered month per attributed person. Education opportunities use the due month.,Care,"#,0"
+Attributed population,Education opportunities,EducationDue,Member-months count one covered month per attributed person. Education opportunities use the due month.,Care,"#,0"
+Attributed population,Education due per 100 member-months,100*EducationDue/MemberMonths,Member-months count one covered month per attributed person. Education opportunities use the due month.,Care,"#,0.00"
+Education outreach,Education completions,EducationDone,Count documented education completion among opportunities due in that month.,Care,"#,0"
+Education outreach,Education completion rate,EducationDone/EducationDue,Count documented education completion among opportunities due in that month.,Care,0.0%
+Education outreach,Outstanding education opportunities,EducationDue-EducationDone,Count documented education completion among opportunities due in that month.,Care,"#,0"
+Quality gap closure,Quality gaps due,GapsDue,Count care-plan tasks by due month. Closed tasks were completed by month end.,Care,"#,0"
+Quality gap closure,Gap closure rate,GapsClosed/GapsDue,Count care-plan tasks by due month. Closed tasks were completed by month end.,Care,0.0%
+Quality gap closure,Unresolved gaps,GapsDue-GapsClosed,Count care-plan tasks by due month. Closed tasks were completed by month end.,Care,"#,0"
+Acute utilization,Inpatient admissions,Admissions,Count admission and emergency visit events by event month. Both may occur during the same episode.,Care,"#,0"
+Acute utilization,Admissions per 1000 member-months,1000*Admissions/MemberMonths,Count admission and emergency visit events by event month. Both may occur during the same episode.,Care,"#,0.00"
+Acute utilization,ED visits per 1000 member-months,1000*EDVisits/MemberMonths,Count admission and emergency visit events by event month. Both may occur during the same episode.,Care,"#,0.00"
+Discharge follow-up,Eligible discharges,EligibleDischarges,Group index discharges with complete 30-day observation by discharge month. Count documented follow-up within seven days.,Care,"#,0"
+Discharge follow-up,Seven-day follow-up rate,Followups/EligibleDischarges,Group index discharges with complete 30-day observation by discharge month. Count documented follow-up within seven days.,Care,0.0%
+Discharge follow-up,Discharges without timely follow-up,EligibleDischarges-Followups,Group index discharges with complete 30-day observation by discharge month. Count documented follow-up within seven days.,Care,"#,0"
+Readmission review,Index discharges with return,Readmissions,Count at most one 30-day inpatient return for each eligible index discharge. Rates are unadjusted.,Care,"#,0"
+Readmission review,Observed 30-day return rate,Readmissions/EligibleDischarges,Count at most one 30-day inpatient return for each eligible index discharge. Rates are unadjusted.,Care,0.0%
+Readmission review,Discharges without return,EligibleDischarges-Readmissions,Count at most one 30-day inpatient return for each eligible index discharge. Rates are unadjusted.,Care,"#,0"
+Medical spending,Medical plan payments,MedicalPaid,Final medical claim payments in USD by service month after runout. PMPM means per covered member-month.,Care,"$#,0.00"
+Medical spending,Medical paid PMPM,MedicalPaid/MemberMonths,Final medical claim payments in USD by service month after runout. PMPM means per covered member-month.,Care,"$#,0.00"
+Medical spending,Other medical paid PMPM,(MedicalPaid-InpatientPaid)/MemberMonths,Final medical claim payments in USD by service month after runout. PMPM means per covered member-month.,Care,"$#,0.00"
+Inpatient cost drivers,Inpatient plan payments,InpatientPaid,Align inpatient dollars and admissions to the admission month. Decompose PMPM into frequency times cost per admission.,Care,"$#,0.00"
+Inpatient cost drivers,Paid per inpatient admission,InpatientPaid/Admissions,Align inpatient dollars and admissions to the admission month. Decompose PMPM into frequency times cost per admission.,Care,"$#,0.00"
+Inpatient cost drivers,Inpatient paid PMPM,InpatientPaid/MemberMonths,Align inpatient dollars and admissions to the admission month. Decompose PMPM into frequency times cost per admission.,Care,"$#,0.00"
+Claims performance,Finalized claims,FinalClaims,Count final claim headers by service month after runout. Fully denied means all lines were denied.,Care,"#,0"
+Claims performance,Fully denied claims,Denied,Count final claim headers by service month after runout. Fully denied means all lines were denied.,Care,"#,0"
+Claims performance,Final denial rate,Denied/FinalClaims,Count final claim headers by service month after runout. Fully denied means all lines were denied.,Care,0.0%
+Analytics delivery,Incoming requests,Requests,Count requests by intake month and deliveries by completion month. On time means delivered by the agreed due date.,Delivery,"#,0"
+Analytics delivery,On-time delivery rate,OnTime/Delivered,Count requests by intake month and deliveries by completion month. On time means delivered by the agreed due date.,Delivery,0.0%
+Analytics delivery,Mean review days,ReviewDays/Delivered,Count requests by intake month and deliveries by completion month. On time means delivered by the agreed due date.,Delivery,"#,0.00"
